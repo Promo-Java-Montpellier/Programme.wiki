@@ -12,5 +12,23 @@ Réaliser une page web CV, reprenant tous les éléments d'un CV classique.
 ○ Au choix :
 i. Sur papier
 ii. Via [balsamiq](https://balsamiq.com)
-
 ● Planifier les étapes de développement (objectif, livrable et date de livraison)
+
+### Projet CV HTML5
+
+● Créer un document Html vide avec les balises ○ html
+○ head
+i. title
+ii. charset ○ body
+● Rajouter l'architecture générale du CV ○ en-tête
+○ corps de page
+○ pied de page
+○ ... tout le reste
+
+### Projet CV CSS3
+
+● aligner correctement les éléments
+● changer la couleur de fond
+● changer la couleur des titres
+● mettre une police adaptée
+● ajouter des bordures si besoin
