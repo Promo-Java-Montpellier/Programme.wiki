@@ -12,4 +12,5 @@ Réaliser une page web CV, reprenant tous les éléments d'un CV classique.
 ○ Au choix :
 i. Sur papier
 ii. Via [balsamiq](https://balsamiq.com)
+
 ● Planifier les étapes de développement (objectif, livrable et date de livraison)
