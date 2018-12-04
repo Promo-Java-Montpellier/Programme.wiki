@@ -16,6 +16,13 @@ A vous de vous organisez en créant un fichier partagé par exemple pour déterm
 
 # Dates
 
-Vacances :
+### Vacances 👍 
+
+Le pont de noël : Le lundi 24 décembre
+Le pont du premier janvier : le lundi 31 janvier
+
+Une semaine est prévue en février à valider !
+
+
  
 Fin de formation en présentiel : 27 mai 2019
