@@ -62,5 +62,7 @@ Rendre le CV responsive sous mobile.
 
          
 [CSS Grid](https://www.sitepoint.com/seven-ways-you-can-place-elements-usi)
+
 (ng-css-grid-layout/)
+
 (http://gridbyexample.com/ https://www.packtpub.com/packt/offers/free)
