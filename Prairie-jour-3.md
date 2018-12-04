@@ -7,14 +7,14 @@
 Réaliser une page web CV, reprenant tous les éléments d'un CV classique.
 → qu’est-ce-qu’on met dedans?
 
-● Dessiner des wireframes de la page et les interactions possibles
+* Dessiner des wireframes de la page et les interactions possibles
 
-○ Guide to wireframing
+* Guide to wireframing
 
-Au choix 
+Au choix : 
 
-i. Sur papier
-ii. Via [balsamiq](https://balsamiq.com)
+* Sur papier
+* Via [balsamiq](https://balsamiq.com)
 
 ● Planifier les étapes de développement (objectif, livrable et date de livraison)
 
