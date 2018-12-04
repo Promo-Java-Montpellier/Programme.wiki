@@ -33,3 +33,10 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 
 . [Github](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)
 
+
+### EXERCICES Java algorithmique ###
+EX 06 07 08 et 09
+* interargir avec l'utilisateur
+* les types et les opérateurs
+* Les boucles et les conditions 
+
