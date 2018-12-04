@@ -20,38 +20,43 @@ ii. Via [balsamiq](https://balsamiq.com)
 
 ### Projet CV HTML5
 
-● Créer un document Html vide avec les balises ○ html
-○ head
-i. title
-ii. charset
+● Créer un document Html vide avec les balises
 
-○ body
+* html
+
+* head
+
+* title
+
+* charset
+
+* body
 
 ● Rajouter l'architecture générale du CV 
 
-○ en-tête
+* en-tête
 
-○ corps de page
+* corps de page
 
-○ pied de page
+* pied de page
 
-○ ... tout le reste
+* ... tout le reste
 
 ### Projet CV CSS3
 
-● aligner correctement les éléments
+* aligner correctement les éléments
 
-● changer la couleur de fond
+* changer la couleur de fond
 
-● changer la couleur des titres
+* changer la couleur des titres
 
-● mettre une police adaptée
+* mettre une police adaptée
 
-● ajouter des bordures si besoin
+* ajouter des bordures si besoin
 
 ## Projet CV BONUS
 
-● Rendre le CV responsive sous mobile.
+Rendre le CV responsive sous mobile.
 
 ### Ressources
 
