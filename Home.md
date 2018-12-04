@@ -6,12 +6,16 @@ ___
 
 > * Un exo = un repo!
 > * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
-> * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
+> * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via [github pages](https://pages.github.com) ou autre.
 > * Quoi qu'il arrive, exos faits ou pas, finis ou pas, envoyez un mail en précisant vos difficultés rencontrées et/ou la raison pour laquelle vous ne les avez pas envoyés! 
+
+## Vous trouverez les détails de tous les exos dans le Wiki 👍 et sur la colonne de droite Jour1, jour2 etc pour la prairie, puis semaine1, semaine2, pour les semaines à venir.
+
+### A la fin de la prairie, nous commencerons les veilles technos. Pour rappel les sujets peuvent être libres, le but étant de faire une présentation d'une quinzaine de minutes incluant 2mns d'intro en anglais.
+A vous de vous organisez en créant un fichier partagé par exemple pour déterminer votre ordre de passage 🥇 
 
 # Dates
 
 Vacances :
  
 Fin de formation en présentiel : 27 mai 2019
-
