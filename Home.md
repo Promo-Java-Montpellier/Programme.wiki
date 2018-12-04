@@ -1,9 +1,5 @@
 Welcome to the Programme wiki!
 
-Welcome to the Programme wiki!
-
-Welcome to the programme-web-dev wiki!
-
 # Rendu
 ___
 > * N'oubliez pas pour chaque rendu de bien mettre Christian (cjuhel.ext.simplon.co) et moi(gpailha@simplon.co) et de déposer le tout sur votre github! 
