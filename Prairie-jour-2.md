@@ -35,7 +35,7 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 
 
 ### EXERCICES Java algorithmique ###
-EX 06 07 08 et 09
+EX 06 07 08 et 09 énoncé dans Programme
 * interargir avec l'utilisateur
 * les types et les opérateurs
 * Les boucles et les conditions 
