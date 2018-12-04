@@ -4,7 +4,7 @@ Welcome to the programme-web-dev wiki!
 
 # Rendu
 ___
-> * N'oubliez pas pour chaque rendu de bien mettre Christian(cjuhel.ext.simplon.co et moi(gpailha@simplon.co) et de déposer le tout sur votre github! 
+> * N'oubliez pas pour chaque rendu de bien mettre Christian (cjuhel.ext.simplon.co) et moi(gpailha@simplon.co) et de déposer le tout sur votre github! 
 
 > * Un exo = un repo!
 > * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
@@ -13,7 +13,8 @@ ___
 
 # Dates
 
-Vacances : 
+Vacances :
+ 
 Fin de formation en présentiel : 27 mai 2019
 
 
