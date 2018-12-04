@@ -11,7 +11,7 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 
 . [Apprenez à créer votre site web](https://openclassrooms.com/fr/courses/1603881-apprenez-a-creer-votre-site-web-avec-html5-et-css3)
 
-#### Les bases du CSS Html et Javascript
+#### Les bases du CSS et Html
 
 . [Que sont les CSS ?](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
 
