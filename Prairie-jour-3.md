@@ -19,16 +19,39 @@ ii. Via [balsamiq](https://balsamiq.com)
 ● Créer un document Html vide avec les balises ○ html
 ○ head
 i. title
-ii. charset ○ body
-● Rajouter l'architecture générale du CV ○ en-tête
+ii. charset
+
+○ body
+
+● Rajouter l'architecture générale du CV 
+
+○ en-tête
+
 ○ corps de page
+
 ○ pied de page
+
 ○ ... tout le reste
 
 ### Projet CV CSS3
 
 ● aligner correctement les éléments
+
 ● changer la couleur de fond
+
 ● changer la couleur des titres
+
 ● mettre une police adaptée
+
 ● ajouter des bordures si besoin
+
+## Projet CV BONUS
+
+● Rendre le CV responsive sous mobile.
+
+### Ressources
+
+         
+[CSS Grid](https://www.sitepoint.com/seven-ways-you-can-place-elements-usi)
+(ng-css-grid-layout/)
+(http://gridbyexample.com/ https://www.packtpub.com/packt/offers/free)
