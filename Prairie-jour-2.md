@@ -1,13 +1,5 @@
 Welcome to the Programme wiki!
 
-# Rendu
-___
-> * N'oubliez pas pour chaque rendu de bien mettre Christian (cjuhel.ext.simplon.co) et moi(gpailha@simplon.co) et de déposer le tout sur votre github! 
-
-> * Un exo = un repo!
-> * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
-> * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
-> * Quoi qu'il arrive, exos faits ou pas, finis ou pas, envoyez un mail en précisant vos difficultés rencontrées et/ou la raison pour laquelle vous ne les avez pas envoyés! 
 
 Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
 
