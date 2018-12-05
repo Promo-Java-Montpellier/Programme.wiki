@@ -36,6 +36,7 @@
 [Exemple JS et HTML](https://jsbin.com/jigaxe/1/edit?html,output)
 
 ## Echauffement JS (Ceux qui le souhaitent peuvent directement passer aux exercices)
+Le bonus est pour ceux qui qui le souhaitent également
 
 Comment tu t’appelles? Vérifier le nom :
 
