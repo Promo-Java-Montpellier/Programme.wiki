@@ -116,5 +116,8 @@ ou moins
 
 ○ pouvoir choisir les nombres min et max
 
-○ pouvoir choisir le nombre de tentatives
+○ pouvoir choisir le nombre de tentatives lecture
+
+[Learn to code awesome websites in HTML5, CSS3, Javascipt](https://dash.generalassemb.ly)
+
        
