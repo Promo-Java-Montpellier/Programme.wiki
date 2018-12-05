@@ -4,8 +4,6 @@ Welcome to the Programme wiki!
 Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
 
 ## Les exercices du jour 2 de la prairie : CSS Donut Whole et carte de visite doivent être rendus avant dimanche minuit.
-(Ci-joint le lien avec les fichiers nécessaires : 
-
 
 #### Quelques liens utiles : 
 
