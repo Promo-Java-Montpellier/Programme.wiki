@@ -37,7 +37,7 @@
 
 ## Echauffement JS
 
-1) Comment tu t’appelles? Vérifier le nom :
+Comment tu t’appelles? Vérifier le nom :
 
 ● Entre 1 et 10 caractères.
 
