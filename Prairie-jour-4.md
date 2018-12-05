@@ -80,5 +80,22 @@ Le programme tire au hasard une opération ( + * - ) et deux chiffres
 
 Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
 
+Exercice JS 1
+
+Calculatrice
+
+● Réaliser un calculatrice simple
+
+○ choisir une opération : + * / -
+
+○ choisir un 1er nombre
+
+○ choisir un 2eme nombre
+
+○ Afficher le résultat
+
+● Bonus
+○ améliorer l'UI/UX pour que cela ressemble à une
+vraie calculatrice
 
 
