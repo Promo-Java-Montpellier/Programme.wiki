@@ -33,8 +33,14 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 
 
 ### EXERCICES Java algorithmique ###
-EX 01 à 09 cf énoncés dans Programme
-* interargir avec l'utilisateur
+
+Exercices 01 à 09 cf énoncés dans Programme (à faire et à rendre en fin de semaine 01) 
+* interagir avec l'utilisateur
 * les types et les opérateurs
 * Les boucles et les conditions 
+
+Exercices 10 à 23 cf énoncés dans Programme (à faire et à rendre en fin de semaine 02) 
+* Array
+* String 
+* Méthodes 
 
