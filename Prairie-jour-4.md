@@ -38,9 +38,13 @@
 ## Echauffement JS
 
 1) Comment tu t’appelles? Vérifier le nom :
+
 ● Entre 1 et 10 caractères.
+
 ● Non-vide.
+
 Répondre :
+
 ● “Bonjour <nom>!”
 
 Echauffement JS 2
@@ -56,8 +60,13 @@ Echauffement JS 3
 ● vérifier que :
 
 *  l'identifiant saisi a plus de 4 caractères
+
 * l'identifiant contient un @
+
 * l'identifiant est "lea@gmail.com" et son mot de
 passe "12345"
+
 Bonus : reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur.
+
+
 
