@@ -85,7 +85,7 @@ Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche
 
 ## Exercice JS 1
 
-Calculatrice
+### Calculatrice
 
 ● Réaliser un calculatrice simple
 
@@ -104,7 +104,7 @@ vraie calculatrice
 
 ## Exercice JS 2
 
-Nombre mystère
+### Nombre mystère
 
 ● Il faut deviner le nombre choisi par l'ordinateur
 
