@@ -1,5 +1,8 @@
 ## Javascript
 
+### Prenez le temps de comprendre les avantages du pair programming
+[Pair programming le référentiel des pratiques agiles](http://referentiel.institut-agile.fr/pairing.html)
+
 ### Découverte de JS
 
 
@@ -80,7 +83,7 @@ Le programme tire au hasard une opération ( + * - ) et deux chiffres
 
 Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
 
-Exercice JS 1
+## Exercice JS 1
 
 Calculatrice
 
@@ -119,5 +122,7 @@ ou moins
 ○ pouvoir choisir le nombre de tentatives lecture
 
 [Learn to code awesome websites in HTML5, CSS3, Javascipt](https://dash.generalassemb.ly)
+
+
 
        
