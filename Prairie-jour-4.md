@@ -35,7 +35,7 @@
 
 [Exemple JS et HTML](https://jsbin.com/jigaxe/1/edit?html,output)
 
-## Echauffement JS
+## Echauffement JS (Ceux qui le souhaitent peuvent directement passer aux exercices)
 
 Comment tu t’appelles? Vérifier le nom :
 
@@ -75,5 +75,10 @@ Le programme tire au hasard une opération ( + * - ) et deux chiffres
 ●  le programme demande le résultat de l'opération à l'utilisateur » ex : "combien font 4 * 7"
 
 ●  affiche si la réponse est juste ou fausse
+
+## Echauffement JS 5
+
+Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin
+
 
 
