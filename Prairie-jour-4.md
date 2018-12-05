@@ -1,8 +1,7 @@
 ## Javascript
 
-### Découverte de Javascript
+### Découverte de JS
 
-Découverte de Js
 
 * [OpenClassRoom](https://openclassrooms.com/fr/courses/2984401-apprenez-a-coder-avec-javascript)
 
