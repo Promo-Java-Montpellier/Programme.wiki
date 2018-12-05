@@ -21,7 +21,7 @@
 
 * [Repl.it](https://repl.it/repls/GeneralEntireScandisk)
 
-### Exemples (n'hésitez pas à refaire avec votre éditeur en parallèle: 
+### Exemples (n'hésitez pas à refaire avec votre éditeur en parallèle: c'est en pratiquant qu'on apprend)
 
 [Les bases](https://jsbin.com/cugice/edit?js,console)
 
