@@ -36,7 +36,6 @@
 [Exemple JS et HTML](https://jsbin.com/jigaxe/1/edit?html,output)
 
 ## Echauffement JS (Ceux qui le souhaitent peuvent directement passer aux exercices)
-Le bonus est pour ceux qui qui le souhaitent également
 
 Comment tu t’appelles? Vérifier le nom :
 
@@ -95,8 +94,27 @@ Calculatrice
 
 ○ Afficher le résultat
 
-● Bonus
+● Bonus (Pour ceux qui ont encore du temps devant eux..)
+
 ○ améliorer l'UI/UX pour que cela ressemble à une
 vraie calculatrice
 
+## Exercice JS 2
 
+Nombre mystère
+
+● Il faut deviner le nombre choisi par l'ordinateur
+
+○ choisir un nombre entre 0 et 9
+
+○ le programme dit si le nombre mystère est plus
+ou moins
+
+○ après 3 tentatives, la partie est perdue
+
+● Bonus
+
+○ pouvoir choisir les nombres min et max
+
+○ pouvoir choisir le nombre de tentatives
+       
