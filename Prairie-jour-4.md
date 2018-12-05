@@ -47,13 +47,13 @@ Répondre :
 
 ● “Bonjour <nom>!”
 
-Echauffement JS 2
+## Echauffement JS 2
 
 Le programme demande la couleur du cheval blanc d'Henri 4, 
 
 puis combien y a-t-il de 7 nains ?
 
-Echauffement JS 3
+## Echauffement JS 3
 
 ● Demander l'identifiant puis le mot de passe
 
