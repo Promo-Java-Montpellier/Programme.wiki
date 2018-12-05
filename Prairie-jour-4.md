@@ -37,3 +37,27 @@
 
 ## Echauffement JS
 
+1) Comment tu t’appelles? Vérifier le nom :
+● Entre 1 et 10 caractères.
+● Non-vide.
+Répondre :
+● “Bonjour <nom>!”
+
+Echauffement JS 2
+
+Le programme demande la couleur du cheval blanc d'Henri 4, 
+
+puis combien y a-t-il de 7 nains ?
+
+Echauffement JS 3
+
+● Demander l'identifiant puis le mot de passe
+
+● vérifier que :
+
+*  l'identifiant saisi a plus de 4 caractères
+* l'identifiant contient un @
+* l'identifiant est "lea@gmail.com" et son mot de
+passe "12345"
+Bonus : reprendre l'exercice login/password en acceptant cette fois plusieurs paires mail/mdp et en donnant 4 essais à l'utilisateur.
+
