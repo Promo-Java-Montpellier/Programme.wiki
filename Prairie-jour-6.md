@@ -22,7 +22,7 @@ A rendre avant dimanche minuit.
 
 #### Bonus
 
-Intégrer les 4 différents wireframe
+Intégrer les 4 différents wireframes 🥇 
 
 #### Conseils
 
