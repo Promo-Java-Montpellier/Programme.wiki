@@ -45,7 +45,7 @@ En tant qu'utilisateur, je peux filtrer la liste de tâches pour voir toutes les
 ajouter un listener lors de la soumission du formulaire
 récupérer le contenu du champ <input name="todo" /> lo de la soumission du formulaire
 
-#### Bonus
+#### Bonus (Les bonus sont pour les plus avancés, sauf si besoin d'aide)
 
 * Enregistrement des données dans le [localStorage](https://developer.mozilla.org/fr/docs/Web/API/Window/localStorage) 
 
