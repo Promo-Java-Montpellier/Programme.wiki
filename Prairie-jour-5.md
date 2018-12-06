@@ -1,1 +1,1 @@
-Atelier libre de travail 
+Toute la journée est consacrée à un atelier libre de travail en autonomie sur les exercices proposés pendant la semaine 01
