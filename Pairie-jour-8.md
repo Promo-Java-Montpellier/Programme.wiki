@@ -3,6 +3,8 @@
 Je dis fameuse parce qu'en principe ce ne sera pas la première ni la dernière que vous allez créer. 
 Souvent lorsque l'on démarre un nouveau langage ou concept on teste en faisant une ToDoList.
 
+### Le projet ToDoList
+
 Réaliser une todo list permettant d'ajouter des choses à se rappeler. Une fois qu'une chose est faite, la rayer. Rajouter la possibilité de n'afficher que les tâches faites, les tâches à faire ou toutes les tâches.
 Projet solo, appliquer pomodoro (a minima).
 
@@ -43,6 +45,17 @@ En tant qu'utilisateur, je peux filtrer la liste de tâches pour voir toutes les
 ajouter un listener lors de la soumission du formulaire
 récupérer le contenu du champ <input name="todo" /> lo de la soumission du formulaire
 
-Conseils
-Utiliser git en continu
-Décomposer un problème en sous-problèmes Dessiner et schématiser tous les problèmes Step by step
+#### Bonus
+
+* Enregistrement des données dans le [localStorage](https://developer.mozilla.org/fr/docs/Web/API/Window/localStorage) 
+
+* Enregistrement des données dans une base de données (via
+backend)
+Possibilité de créer plusieurs listes et de les nommer
+
+#### Conseils 
+
+* Utiliser git en continu
+* Décomposer un problème en sous-problèmes 
+* Dessiner et schématiser tous les problèmes Step by step
+
