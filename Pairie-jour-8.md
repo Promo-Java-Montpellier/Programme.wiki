@@ -27,3 +27,13 @@ Css
 Ajouter du CSS pour enjoliver le site : centrer le titre de la page
 changer la couleur de fond mettre la police Open sans-serif rayer les tâches faites
 augmenter les dimensions du champ Input et du bouton formulaire
+
+Javascript
+Ajouter du Js pour dynamiser le site :
+afficher une fenêtre alert souhaitant la bienvenue
+afficher du texte dans la console Js du navigateur
+utiliser et ajouter Jquery à la page
+ajouter une balise p à la fin du body
+ajouter une tâche dans la liste à l'ouverture de la page
+ajouter un listener lors de la soumission du formulaire
+récupérer le contenu du champ <input name="todo" /> lo de la soumission du formulaire
