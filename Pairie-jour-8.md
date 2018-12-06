@@ -1,0 +1,2 @@
+Réaliser une todo list permettant d'ajouter des choses à se rappeler. Une fois qu'une chose est faite, la rayer. Rajouter la possibilité de n'afficher que les tâches faites, les tâches à faire ou toutes les tâches.
+Projet solo, appliquer pomodoro (a minima).
