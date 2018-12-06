@@ -26,7 +26,8 @@ Le programme écrit tous les nombres entre 0 et 100
 
 * pour chaque multiple de 5 et 7, il écrit "FizzBuzz" 
 
-Le reste la journée est consacrée à un atelier libre de travail en autonomie sur les exercices proposés pendant la semaine 01.
+#### Le reste la journée est consacrée à un atelier libre de travail en autonomie sur les exercices proposés pendant la semaine 01 pour permettre aux potentiels retardataires d'avancer sur le travail avant la semaine prochaine. 
+Pour ceux qui seraient en manque de travail, qu'ils viennent me voir j'ai des exercices bonus à partager.. 😉 
 
 
 
