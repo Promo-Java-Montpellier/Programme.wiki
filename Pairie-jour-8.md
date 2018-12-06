@@ -9,3 +9,8 @@ En tant qu'utilisateur, je peux voir toutes les tâches, faites ou
 En tant qu'utilisateur, je peux filtrer la liste de tâches pour ne que les tâches faites
 En tant qu'utilisateur, je peux filtrer la liste de tâches pour ne que les tâches à faire
 En tant qu'utilisateur, je peux filtrer la liste de tâches pour voir toutes les tâches
+
+Projet ToDoList
+Comprendre les objectifs et les besoins
+Dessiner des wireframes de la page et des intéractions possi
+Planifier les étapes de développement (objectif, livrable et dat livraison)
