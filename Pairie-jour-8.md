@@ -43,7 +43,7 @@ Projet solo, appliquer pomodoro (a minima).
 * ajouter une balise p à la fin du body
 * ajouter une tâche dans la liste à l'ouverture de la page
 ajouter un listener lors de la soumission du formulaire
-récupérer le contenu du champ <input name="todo" /> lo de la soumission du formulaire
+récupérer le contenu du champ <input name="todo" /> lors de la soumission du formulaire
 
 #### Bonus (Les bonus sont pour les plus avancés, sauf si besoin d'aide des collègues)
 
