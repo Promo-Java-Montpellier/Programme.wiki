@@ -14,3 +14,10 @@ Projet ToDoList
 Comprendre les objectifs et les besoins
 Dessiner des wireframes de la page et des intéractions possi
 Planifier les étapes de développement (objectif, livrable et dat livraison)
+
+Projet ToDoList
+Html
+Créer un document Html vide avec les balises html
+head
+title
+charset body
