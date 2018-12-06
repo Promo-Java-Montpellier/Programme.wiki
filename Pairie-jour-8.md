@@ -21,3 +21,9 @@ Créer un document Html vide avec les balises html
 head
 title
 charset body
+
+Projet ToDoList
+Css
+Ajouter du CSS pour enjoliver le site : centrer le titre de la page
+changer la couleur de fond mettre la police Open sans-serif rayer les tâches faites
+augmenter les dimensions du champ Input et du bouton formulaire
