@@ -39,8 +39,4 @@ Exercices 01 à 09 cf énoncés dans Programme (à faire et à rendre en fin de 
 * les types et les opérateurs
 * Les boucles et les conditions 
 
-Exercices 10 à 23 cf énoncés dans Programme (à faire et à rendre en fin de semaine 02) 
-* Array
-* String 
-* Méthodes 
 
