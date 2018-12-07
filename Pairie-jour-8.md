@@ -6,7 +6,6 @@ Souvent lorsque l'on démarre un nouveau langage ou concept on teste en faisant 
 ### Le projet ToDoList
 
 Réaliser une todo list permettant d'ajouter des choses à se rappeler. Une fois qu'une chose est faite, la rayer. Rajouter la possibilité de n'afficher que les tâches faites, les tâches à faire ou toutes les tâches.
-Projet solo, appliquer pomodoro (a minima).
 
 #### User stories
 
@@ -18,8 +17,8 @@ Projet solo, appliquer pomodoro (a minima).
 * En tant qu'utilisateur, je peux filtrer la liste de tâches pour voir toutes les tâches
 
 * Comprendre les objectifs et les besoins
-* Dessiner des wireframes de la page et des intéractions possi
-* Planifier les étapes de développement (objectif, livrable et dat livraison)
+* Dessiner des wireframes de la page et des intéractions possibles
+* Planifier les étapes de développement (objectif, livrable et date de livraison)
 
 #### Html
 
@@ -39,19 +38,10 @@ Projet solo, appliquer pomodoro (a minima).
 * Ajouter du Js pour dynamiser le site :
 * afficher une fenêtre alert souhaitant la bienvenue
 * afficher du texte dans la console Js du navigateur
-* utiliser et ajouter Jquery à la page
-* ajouter une balise p à la fin du body
 * ajouter une tâche dans la liste à l'ouverture de la page
-ajouter un listener lors de la soumission du formulaire
-récupérer le contenu du champ <input name="todo" /> lors de la soumission du formulaire
+* ajouter un listener lors de la soumission du formulaire
+* récupérer le contenu du champ <input name="todo" /> lors de la soumission du formulaire
 
-#### Bonus (Les bonus sont pour les plus avancés, sauf si besoin d'aide des collègues)
-
-* Enregistrement des données dans le [localStorage](https://developer.mozilla.org/fr/docs/Web/API/Window/localStorage) 
-
-* Enregistrement des données dans une base de données (via
-backend)
-Possibilité de créer plusieurs listes et de les nommer
 
 #### Conseils 
 
