@@ -40,3 +40,7 @@ Exercices 01 à 09 cf énoncés dans Programme (à faire et à rendre en fin de 
 * Les boucles et les conditions 
 
 
+
+cf Themes_&_Ressources-Semaine01  (dans Programme)
+
+
