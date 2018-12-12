@@ -1,19 +1,18 @@
 
 # JAVA
 
+## Programme-Semaine03 : 
 * Correction des Exercices de la Prairie Semaine 01
 
-## Programme-Semaine03 : Programmation Orientée Objet 
+### Programmation Orientée Objet :
 
+* Introduction à la POO en Java: La notion d'objet
 
-### Introduction à la POO en Java: La notion d'objet
-	
-	
-Définition d'une Classe 
+* Définition d'une Classe 
 
-Encapsulation 
+* Encapsulation 
 
-Héritage
+* Héritage
 
 
 ## EXERCICES Java algorithmique : à rendre avant la fin de semaine
@@ -35,7 +34,4 @@ Ressources :
  http://blog.paumard.org/cours/java/chap04-structure-classe.html
 
  https://openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/21282-votre-premiere-classe
-
-
-                                                  -------------------
 
