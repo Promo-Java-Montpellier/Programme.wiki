@@ -32,15 +32,31 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 . [Github](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)
 
 
-### EXERCICES Java algorithmique ###
-
-Exercices 01 à 09 cf énoncés dans Programme (à faire et à rendre en fin de semaine 01) 
-* interagir avec l'utilisateur
-* les types et les opérateurs
-* Les boucles et les conditions 
 
 
+# # JAVA
+## Programme-Semaine01 
 
-cf Themes_&_Ressources-Semaine01  (dans Programme)
+     ### Introduction
 
+     ### Généralités
 
+     ### Les variables : déclaration , initialisation, affectation, opérateurs
+
+    ###  Les structures de contrôle
+
+## EXERCICES Java algorithmique : Exercices 01 à 09 
+
+### Ressources:
+http://www.jmdoudoux.fr/java/dej/chap-syntaxe.htm
+https://www.youtube.com/watch?v=nAgtqpTzAnA (manipuler les variables )
+https://www.youtube.com/watch?v=L_ZJ6-7ftXw (types valeurs)
+https://www.youtube.com/watch?v=6_7ba6Y8Z9U (instructions et variables)
+https://www.youtube.com/watch?v=Vc0lGcl0m7A (if ...)
+https://www.youtube.com/watch?v=LGB_cFcrQe4 (for)
+https://www.youtube.com/watch?v=WFPQmtC-4lg (if …)
+https://www.youtube.com/watch?v=KOkaVLZGh0w (while)
+https://www.youtube.com/watch?v=FprG-XnnCd4 (les boucles et les conditions)
+https://www.youtube.com/watch?v=3AfX4_jrdLw (exemple de if)
+https://www.youtube.com/watch?v=7cEwm4q8tHM (boucle sans fin)
+https://www.youtube.com/watch?v=uOKERd9K7n0 (exemple)
