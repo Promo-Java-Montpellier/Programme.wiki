@@ -34,3 +34,33 @@ Intégrer les 4 différents wireframes 🥇
 
 Utiliser git en continu !
 
+
+# JAVA
+
+## Programme-Semaine02
+
+* les Tableaux
+
+* Les chaînes de caractères
+
+* Les sous programmes (méthodes et procédures)
+
+## EXERCICES Java algorithmique : à rendre avant la fin de semaine
+(Jour06)
+* Exercices 10 à 23
+
+### Ressources:
+
+http://www.jmdoudoux.fr/java/dej/chap-syntaxe.htm
+
+https://www.youtube.com/watch?v=jH6xgCjQwdM (type Array)
+
+https://www.youtube.com/watch?v=9vvxFt0D25s (entrées sorties)
+
+https://www.youtube.com/watch?v=oCseTXvUKOY (écrire un menu)
+
+https://www.youtube.com/watch?v=r8Jinmj_TsM (boucles imbriquées)
+
+https://www.youtube.com/watch?v=Y1lHATxShgI (adapter la taille d'un tableau) 
+
+https://openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/21114-les-methodes-declasse
