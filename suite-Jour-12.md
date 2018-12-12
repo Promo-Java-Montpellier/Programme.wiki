@@ -1,4 +1,4 @@
-#  Java POO - Les packages, visibilité, Encapsulation
+#  Java POO - Les packages, visibilité, encapsulation
 
 Ressources: 
 www.jmdoudoux.fr/java/dej/chap-poo.htm
