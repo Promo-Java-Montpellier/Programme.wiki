@@ -1,8 +1,10 @@
-# Java POO - Les packages, visibilité  et L'encapsulation
+#  Java POO - Les packages, visibilité  et L'encapsulation
 
-Ressources : JMDoudoux
-             blogPaumard
+Ressource
+www.jmdoudoux.fr/java/dej/chap-poo.htm
+www.blog.paumard.org/cours/java/chap04-structure-classe.html 
+www.openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/21282-votre-premiere-classe
 
-**Ex Demo Pas à Pas **Packages, Visibilité , Encapsulation 
+**Ex Demo Pas à Pas ** Packages, Visibilité , Encapsulation 
 
 Exercice 025
