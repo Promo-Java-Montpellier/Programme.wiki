@@ -1,10 +1,32 @@
-# JAVA 
+
+# JAVA
 
 * Correction des Exercices de la Prairie Semaine 01
 
-                                                  -------------------
+## Programme-Semaine03 : Programmation Orientée Objet 
 
-# Programmation Orientée Objet 
+
+### Introduction à la POO en Java: La notion d'objet
+	
+	
+### Définition d'une Classe 
+
+* POO et UML
+
+* membre d'instance Vs membre de classe 
+
+* Le Constructeur & le destructeur
+
+* Ex 024 
+
+
+
+* Introduction
+
+* Généralités
+
+
+
 
 Ressources :
 
@@ -16,18 +38,4 @@ Ressources :
 
 
                                                   -------------------
-
-
-## Introduction à la POO en Java: La notion d'objet
-	
-	
-## Définition d'une Classe 
-
-	POO et UML
-
-	membre d'instance Vs membre de classe 
-
-	Le Constructeur & le destructeur
-
-	Ex 024 
 
