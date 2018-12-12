@@ -34,7 +34,8 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 
 
 
-# # JAVA
+# JAVA
+
 ## Programme-Semaine01 
 
      ### Introduction
@@ -48,15 +49,27 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 ## EXERCICES Java algorithmique : Exercices 01 à 09 
 
 ### Ressources:
+
 http://www.jmdoudoux.fr/java/dej/chap-syntaxe.htm
+
 https://www.youtube.com/watch?v=nAgtqpTzAnA (manipuler les variables )
+
 https://www.youtube.com/watch?v=L_ZJ6-7ftXw (types valeurs)
+
 https://www.youtube.com/watch?v=6_7ba6Y8Z9U (instructions et variables)
+
 https://www.youtube.com/watch?v=Vc0lGcl0m7A (if ...)
+
 https://www.youtube.com/watch?v=LGB_cFcrQe4 (for)
+
 https://www.youtube.com/watch?v=WFPQmtC-4lg (if …)
 https://www.youtube.com/watch?v=KOkaVLZGh0w (while)
+
 https://www.youtube.com/watch?v=FprG-XnnCd4 (les boucles et les conditions)
+
 https://www.youtube.com/watch?v=3AfX4_jrdLw (exemple de if)
+
 https://www.youtube.com/watch?v=7cEwm4q8tHM (boucle sans fin)
+
 https://www.youtube.com/watch?v=uOKERd9K7n0 (exemple)
+
