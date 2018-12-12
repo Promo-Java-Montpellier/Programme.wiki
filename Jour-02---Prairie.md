@@ -52,7 +52,7 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 * Exercices 03 à 05 
 
 (Jour03)
- Exercices 06 à 09 
+ * Exercices 06 à 09 
 
 ### Ressources:
 
