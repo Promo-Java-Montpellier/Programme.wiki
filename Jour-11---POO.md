@@ -9,24 +9,24 @@
 ### Introduction à la POO en Java: La notion d'objet
 	
 	
-### Définition d'une Classe 
+Définition d'une Classe 
 
-* POO et UML
+Encapsulation 
 
-* membre d'instance Vs membre de classe 
-
-* Le Constructeur & le destructeur
-
-* Ex 024 
+Héritage
 
 
+## EXERCICES Java algorithmique : à rendre avant la fin de semaine
+(Jour11)
+* Exercices 24 
 
-* Introduction
+(Jour12)
+* Exercices 25
 
-* Généralités
+* Démo pas à pas 
 
-
-
+(Jour 13)
+* Exercices 26 à 30  
 
 Ressources :
 
