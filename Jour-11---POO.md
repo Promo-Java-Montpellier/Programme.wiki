@@ -15,12 +15,16 @@ Ressources :
 
                                                   -------------------
 
-Introduction à la POO en Java : La notion d'objet
+**Introduction à la POO en Java** : La notion d'objet
 	
 	
-Définition d'une Classe 
+**Définition d'une Classe **
+
 	POO et UML
+
 	membre d'instance Vs membre de classe 
+
 	Le Constructeur & le destructeur
+
 	Ex 024 
 
