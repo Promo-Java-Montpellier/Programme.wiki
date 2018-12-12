@@ -6,5 +6,5 @@
 
 * Introduction à la POO en Java
 
-* Ex024-POO_decouverte_ClassUser
+* Ex024-POO_decouverte
 
