@@ -6,5 +6,7 @@
 
 * Introduction à la POO en Java
 
+ressource : http://www.jmdoudoux.fr/java/dej/chap-poo.htm
+
 * Ex024-POO_decouverte
 
