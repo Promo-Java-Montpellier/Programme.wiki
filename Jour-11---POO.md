@@ -17,17 +17,18 @@
 
 ## EXERCICES Java algorithmique : à rendre avant la fin de semaine
 (Jour11)
-* Exercices 24 
+* Exercice 24 
 
 (Jour12)
-* Exercices 25
+* Exercice 25
 
 * Démo pas à pas 
 
 (Jour 13)
 * Exercices 26 à 30  
 
-Ressources :
+
+## Ressources :
 
  http://www.jmdoudoux.fr/java/dej/chap-poo.htm
 
