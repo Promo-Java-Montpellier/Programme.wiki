@@ -4,7 +4,7 @@
 
                                                   -------------------
 
-## **Programmation Orientée Objet **
+# Programmation Orientée Objet 
 
 Ressources :
 
@@ -18,10 +18,10 @@ Ressources :
                                                   -------------------
 
 
-Introduction à la POO en Java: La notion d'objet
+## Introduction à la POO en Java: La notion d'objet
 	
 	
-Définition d'une Classe 
+## Définition d'une Classe 
 
 	POO et UML
 
