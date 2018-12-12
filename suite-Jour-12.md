@@ -7,8 +7,8 @@ www.blog.paumard.org/cours/java/chap04-structure-classe.html
 
 www.openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/21282-votre-premiere-classe
 
-DémoEncapsulation Packages, Visibilité 
+DémoEncapsulation.zip  (démo d'encapsulation)
 
-Pas à Pas Classe Encapsulation Constructeur 
+EX025DemoPaPClasseEncapsulationConstructeur (Démo: Pas à Pas Classe Encapsulation Constructeur) 
 
-Exercice 025
+Exercice 025 
