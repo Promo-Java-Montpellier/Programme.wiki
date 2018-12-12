@@ -68,3 +68,9 @@ Rendre le CV responsive sous mobile.
 http://gridbyexample.com/ https://www.packtpub.com/packt/offers/free
 
 ### N'hésitez pas à revenir sur les liens du jour 2
+
+
+# JAVA
+## EXERCICES Java algorithmique : 
+ 
+* Exercices 06 à 09 
