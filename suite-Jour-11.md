@@ -2,7 +2,7 @@
 
 * Correction des Exercices de la Prairie Semaine 01
 
-## **Programmation Orientée Objet**
+## **Programmation Orientée Objet en Java**
 
 * Introduction à la POO
 
