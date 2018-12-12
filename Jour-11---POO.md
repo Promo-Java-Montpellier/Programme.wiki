@@ -15,7 +15,7 @@
 * Héritage
 
 
-## EXERCICES Java algorithmique : à rendre avant la fin de semaine
+### EXERCICES Java algorithmique : à rendre avant la fin de semaine
 (Jour11)
 * Exercice 24 
 
@@ -28,7 +28,7 @@
 * Exercices 26 à 30  
 
 
-## Ressources :
+### Ressources :
 
  http://www.jmdoudoux.fr/java/dej/chap-poo.htm
 
