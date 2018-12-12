@@ -46,10 +46,12 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 
 * Les structures de contrôle
 
-## EXERCICES Java algorithmique : 
-
+## EXERCICES Java algorithmique : à rendre avant la fin de semaine
+(Jour02)
 * Exercices 01 à 02 
 * Exercices 03 à 05 
+(Jour03)
+ Exercices 06 à 09 
 
 ### Ressources:
 
