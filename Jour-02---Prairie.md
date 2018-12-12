@@ -38,13 +38,13 @@ Les 8 prochains jours seront donc une immersion en totale autonomie sur plusieur
 
 ## Programme-Semaine01 
 
-     ### Introduction
+* Introduction
 
-     ### Généralités
+* Généralités
 
-     ### Les variables : déclaration , initialisation, affectation, opérateurs
+* Les variables : déclaration , initialisation, affectation, opérateurs
 
-    ###  Les structures de contrôle
+* Les structures de contrôle
 
 ## EXERCICES Java algorithmique : Exercices 01 à 09 
 
@@ -63,6 +63,7 @@ https://www.youtube.com/watch?v=Vc0lGcl0m7A (if ...)
 https://www.youtube.com/watch?v=LGB_cFcrQe4 (for)
 
 https://www.youtube.com/watch?v=WFPQmtC-4lg (if …)
+
 https://www.youtube.com/watch?v=KOkaVLZGh0w (while)
 
 https://www.youtube.com/watch?v=FprG-XnnCd4 (les boucles et les conditions)
