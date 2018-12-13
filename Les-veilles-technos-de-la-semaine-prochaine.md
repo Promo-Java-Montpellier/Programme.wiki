@@ -15,7 +15,7 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour chacun d'en
 #### Lundi 17 : TDD -> Nicolas
 #### Mardi 18 : Semantic UI -> Paul 
 #### Mercredi 19 : Le cycle en V -> Eric
-#### Jeudi 20 :  Lucas -> La POO 
+#### Jeudi 20 : La POO -> Lucas 
 #### Vendredi 21 :  Scrum -> Ioanna 
 
 ##### Lundi 24 : On fait le pont ! 😃  
