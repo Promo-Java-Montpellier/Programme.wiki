@@ -1,7 +1,6 @@
 ## Pourquoi ?
 
-Pour découvrir et partager ce qui existe autour d'un sujet, d'un langage, d'une techno etc dans le numérique au sens large pour pouvoir les aborder, ou pas, 😄 et acquérir une vision d'ensemble du sujet. En bref savoir ce qui existe !
-Pour le moment je vous ai mis des sujets génériques.
+Pour découvrir et partager ce qui existe autour d'un sujet, d'un langage, d'une techno etc dans le numérique au sens large pour pouvoir les aborder, ou pas, 😄 tout au long de la formation et acquérir une vision d'ensemble du sujet. En bref savoir ce qui existe !
 
 Je vous donne aujourd'hui un premier aperçu de ce que vous pouvez présenter. L'idée c'est de prendre un sujet et d'en faire un mini exposé de 15 / 20 minutes avec une partie (2mns) en anglais. 💯 
 
