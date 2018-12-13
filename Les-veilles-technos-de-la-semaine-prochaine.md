@@ -7,8 +7,10 @@ Je vous donne aujourd'hui un premier aperçu de ce que vous pouvez présenter. L
 
 Chaque sujet peut être traité comme vous le souhaitez : slides, live coding, le tout accompagné par une démo si possibilité. Le but étant de partager vos connaissances, et de susciter un intérêt qui se traduira par des questions à la fin de votre présentation.
 
-Je vous donne quelques sujets si rien ne vous vient à l'esprit pour les 15 prochaines veilles.
+Je vous donne quelques sujets si rien ne vous vient à l'esprit pour chacun d'entre vous.
 ##### Libre à vous de présenter un sujet qui vous tient à coeur et que vous souhaitez partager aux collègues.
+
+### Ordre de passage
 
 #### Lundi 17 : TDD -> Nicolas
 #### Mardi 18 : Semantic UI -> Paul 
@@ -27,3 +29,4 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour les 15 proc
 ##### Mardi 1er  : 😴 💤 Bonne année !
 #### Mercredi 2 janvier 2019 : Qu'est-ce qu'une base de données ? -> Benjamin
 #### Jeudi 3 : P5.js -> Sabrina
+#### Vendredi 4 : Slim -> Medhi
