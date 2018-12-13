@@ -31,3 +31,6 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour chacun d'en
 #### Jeudi 3 : ES6 -> Kevin
 #### Vendredi 4 : Slim -> Medhi
 #### Lundi 5 : P5.js -> Sabrina
+#### Mardi 6 : Lumen -> Guillaume
+#### Mardi 7 : Materialize -> Pablo
+
