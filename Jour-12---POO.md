@@ -9,7 +9,7 @@
 (Jour12)
 * Exercice 25
 
-* Démo pas à pas 
+* Démo pas à pas (TD)
 
 * Exercices 26 à 30
 
