@@ -1,6 +1,7 @@
 ## Pourquoi ?
 
-Pour découvrir et partager ce qui existe autour d'un sujet, d'un langage, d'une techno etc dans le numérique au sens large pour pouvoir les aborder, ou pas, 😄 en plus approfondi tout le long de la formation.
+Pour découvrir et partager ce qui existe autour d'un sujet, d'un langage, d'une techno etc dans le numérique au sens large pour pouvoir les aborder, ou pas, 😄 et acquérir une vision d'ensemble du sujet. En bref savoir ce qui existe !
+Pour le moment je vous ai mis des sujets génériques.
 
 Je vous donne aujourd'hui un premier aperçu de ce que vous pouvez présenter. L'idée c'est de prendre un sujet et d'en faire un mini exposé de 15 / 20 minutes avec une partie (2mns) en anglais. 💯 
 
@@ -33,5 +34,5 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour chacun d'en
 #### Lundi 5 : P5.js -> Sabrina
 #### Mardi 6 : Lumen -> Guillaume
 #### Mardi 7 : Materialize -> Pablo
-#### Mercredi 8 : Lucas -> Express.js
+#### Mercredi 8 : Lucas -> La POO
 
