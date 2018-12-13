@@ -22,4 +22,6 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour les 15 proc
 #### Jeudi 27 : Le cloud computing : -> Thibault
 #### Vendredi 28 : Wordpress -> Justine
 
-#### Lundi 31 : On fait le pont ! 
+#### Lundi 31 : On fait le pont ! 🎉 
+#### Mercredi 2 janvier 2019 : Qu'est-ce qu'une base de données ? -> Benjamin
+#### Jeudi 3 : P5.js -> Sabrina
