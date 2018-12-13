@@ -13,7 +13,8 @@
 
 * Exercices 26 à 30
 
-Ressources: 
+### Ressources :
+
 www.jmdoudoux.fr/java/dej/chap-poo.htm
 
 www.blog.paumard.org/cours/java/chap04-structure-classe.html 
