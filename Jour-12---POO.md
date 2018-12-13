@@ -1,4 +1,17 @@
-#  Java POO - Les packages, visibilité, encapsulation
+# JAVA
+
+### Programmation Orientée Objet :
+
+* Encapsulation 
+
+### EXERCICES Java algorithmique : à rendre avant la fin de semaine
+
+(Jour12)
+* Exercice 25
+
+* Démo pas à pas 
+
+* Exercices 26 à 30
 
 Ressources: 
 www.jmdoudoux.fr/java/dej/chap-poo.htm
