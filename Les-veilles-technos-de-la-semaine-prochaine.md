@@ -2,6 +2,8 @@
 
 Pour découvrir et partager ce qui existe autour d'un sujet, d'un langage, d'une techno etc dans le numérique au sens large pour pouvoir les aborder, ou pas, 😄 tout au long de la formation et acquérir une vision d'ensemble du sujet. En bref savoir ce qui existe !
 
+Mais pas que, cela sera un entraînement pour apprendre à présenter devant un public.. Exercice pas simple, mais qui vous sera utile lors de votre passage pour la certification et votre futur métier.
+
 Je vous donne aujourd'hui un premier aperçu de ce que vous pouvez présenter. L'idée c'est de prendre un sujet et d'en faire un mini exposé de 15 / 20 minutes avec une partie (2mns) en anglais. 💯 
 
 
