@@ -15,7 +15,7 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour chacun d'en
 #### Lundi 17 : TDD -> Nicolas
 #### Mardi 18 : Semantic UI -> Paul 
 #### Mercredi 19 : Le cycle en V -> Eric
-#### Jeudi 20 : Sass/Compass -> Romain
+#### Jeudi 20 :  Lucas -> La POO 
 #### Vendredi 21 :  Scrum -> Ioanna 
 
 ##### Lundi 24 : On fait le pont ! 😃  
@@ -33,5 +33,4 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour chacun d'en
 #### Lundi 5 : P5.js -> Sabrina
 #### Mardi 6 : Lumen -> Guillaume
 #### Mardi 7 : Materialize -> Pablo
-#### Mercredi 8 : Lucas -> La POO
-
+#### Mercredi 8 : Sass/Compass -> Romain
