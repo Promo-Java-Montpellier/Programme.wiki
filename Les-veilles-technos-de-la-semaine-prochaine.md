@@ -16,14 +16,14 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour les 15 proc
 #### Jeudi 20 : Sass/Compass -> Romain
 #### Vendredi 21 :  Scrum -> Ioanna 
 
-#### Lundi 24 : On fait le pont ! 😃  
-#### Mardi 25 : Joyeux Noël 🎅 🎅 
+##### Lundi 24 : On fait le pont ! 😃  
+##### Mardi 25 : Joyeux Noël 🎅 🎅 
 
 #### Mercredi 26 : NodesJs -> Ruben
 #### Jeudi 27 : Le cloud computing : -> Thibault
 #### Vendredi 28 : Wordpress -> Justine
 
-#### Lundi 31 : On fait le pont ! 🎉 
-#### Mardi 1er  : 😴 💤 Bonne année !
+##### Lundi 31 : On fait le pont ! 🎉 
+##### Mardi 1er  : 😴 💤 Bonne année !
 #### Mercredi 2 janvier 2019 : Qu'est-ce qu'une base de données ? -> Benjamin
 #### Jeudi 3 : P5.js -> Sabrina
