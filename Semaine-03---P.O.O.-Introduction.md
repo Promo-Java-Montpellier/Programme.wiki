@@ -1,4 +1,4 @@
-# L'approche Orientée objet INTRODUCTION
+# L'approche orientée objet : INTRODUCTION
 
 ## Représentation UML d'une classe
 
