@@ -31,3 +31,13 @@
 * appeler une méthode d'instance.
 
 
+
+Ressources
+
+http://www.jmdoudoux.fr/java/dej/chap-poo.htm
+
+http://blog.paumard.org/cours/java/chap04-structure-classe.html
+
+https://openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/21282-votre-premiere-classe
+
+
