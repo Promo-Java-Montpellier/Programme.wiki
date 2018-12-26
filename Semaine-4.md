@@ -73,7 +73,7 @@ Et si vous utilisiez tous ces nouveaux outils pour améliorer votre CV?
 * [JS : the good parts](http://gnab.github.io/js-workshop/#1)
 * [MDN : Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
 * [MDN : Variable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
-* [MDN : Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_
+* [MDN : Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_)
 
 ### Interlude prise de tête
 
