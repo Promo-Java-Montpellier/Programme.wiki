@@ -90,8 +90,8 @@ Exemples :
  codingame en compétition ou codewars, au choix de chacun.
 
 #### Debug
-![Bug](http://www.mongodbspain.com/wp-content/uploads/2014/02/2585-dbe24bb5_680_400.jpg)
-* [Le debugger de ChromeDevTools] (https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
+* [Bug](http://www.mongodbspain.com/wp-content/uploads/2014/02/2585-dbe24bb5_680_400.jpg)
+* [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
 
 ### Un peu de lecture
