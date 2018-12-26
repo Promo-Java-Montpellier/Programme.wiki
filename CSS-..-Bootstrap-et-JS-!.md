@@ -42,9 +42,14 @@ Installation des outils nécessaires pour son environnement de travail :
 * [NPM](https://www.npmjs.com/)
 * [Browser-Sync](https://www.browsersync.io/) 
 
-### Les frameworks les plus utilisés parmi bien d'autres
-* [SemanticUI](http://semantic-ui.com/)
+### Les frameworks 
 * [Twitter Bootstrap](http://getbootstrap).
+Il existe aussi :
+N'hésitez pas à être curieux et aller voir comment ils fonctionnent en reprenant par exemple votre maquette du site de la couturière. 
+* [SemanticUI](http://semantic-ui.com/) 
+* [Zurb Foundation](http://foundation.zurb.com/)
+* [Bulma](https://bulma.io/) 
+
 
 ### Projet AirBnB
 Par groupe vous allez refaire le site de AirBnB avec le framework CSS Bootstrap.
@@ -81,6 +86,11 @@ Exemples :
 
 #### S'amuser en codant
  codingame en compétition ou codewars, au choix de chacun.
+
+#### Debug
+![Bug](http://www.mongodbspain.com/wp-content/uploads/2014/02/2585-dbe24bb5_680_400.jpg)
+* [Le debugger de ChromeDevTools] (https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
+
 
 ### Un peu de lecture
 #### Culture web
