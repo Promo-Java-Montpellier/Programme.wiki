@@ -44,7 +44,9 @@ Installation des outils nécessaires pour son environnement de travail :
 
 ### Les frameworks 
 * [Twitter Bootstrap](http://getbootstrap).
-Il existe aussi :
+#### Il existe aussi :
+
+
 N'hésitez pas à être curieux et aller voir comment ils fonctionnent en reprenant par exemple votre maquette du site de la couturière. 
 * [SemanticUI](http://semantic-ui.com/) 
 * [Zurb Foundation](http://foundation.zurb.com/)
@@ -56,9 +58,9 @@ Par groupe vous allez refaire le site de AirBnB avec le framework CSS Bootstrap.
 Pensez Agile ! Définissez bien les tâches de chacun ! Utilisez GIT !!
 
 les groupes : 
-Ruben, Medhi, Nicolas, Eric, Justine.
-Paul, Iohanna, Guillaume,Thibault, Romain
-Kévin, Sabrina, Benjamin, Lucas, Pablo 
+* Ruben, Medhi, Nicolas, Eric, Justine.
+* Paul, Iohanna, Guillaume,Thibault, Romain
+* Kévin, Sabrina, Benjamin, Lucas, Pablo 
 
 **A rendre avant dimanche minuit!**
 
