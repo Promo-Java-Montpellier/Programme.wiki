@@ -17,7 +17,7 @@ diagramme et maquette
 
 #### Dans chaque menu des sous menus.
 
-### Formation Free Formers
+### Formation Free Formers animée par Claireline
 Accélérer vos compétences digitales
 
 ## Jeudi
