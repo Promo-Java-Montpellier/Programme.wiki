@@ -8,7 +8,7 @@
 
 Exercice : créer un site pour une couturière qui veut se faire connaitre à travers un site.
 * Créer l'architecture du site avec des mockups
-Diagramme et maquette
+diagramme et maquette
 
 #### Sur votre page home : Les menus 
 * présentation des membres
