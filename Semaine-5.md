@@ -12,7 +12,7 @@ En Javascript, écrire une fonction “masquer()” telle que :
 
 ### Quelques notions essentielles pour la suite
 
-####Les types en Js
+#### Les types en Js
 Dans l'adresse du navigateur, tapez about:blank
 Ouvrir la console dév.
 > var a = "hello";
