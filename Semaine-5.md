@@ -71,7 +71,7 @@ Rendez-le pour dimanche
 * [Mémento jQuery] (https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
 
-#### Exercices à rendre dimanche 08/01
+#### Exercices à rendre dimanche
 * [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
