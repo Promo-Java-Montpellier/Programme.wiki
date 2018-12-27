@@ -78,8 +78,8 @@ Rendez-le pour dimanche
 
 ## Jeudi
 ### Le moment rassurant
-![Not alone](http://www.nobledeedsandhotbaths.com/wp-content/uploads/2015/03/keep-calm-cause-you-are-not-alone.jpg)
-* [Le désespoir du développeur] (https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)  
+[Not alone](http://www.nobledeedsandhotbaths.com/wp-content/uploads/2015/03/keep-calm-cause-you-are-not-alone.jpg)
+[Le désespoir du développeur](https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)  
 
 ### Randori
 En Javascript, écrire une fonction “maxEtMin()”telle que : 
@@ -93,31 +93,31 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 
 ### C'est beau, ça bouge : jQuery UI 
 Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices à rendre cette semaine?
-* [Le site qui va bien] (https://jqueryui.com/)
+* [Le site qui va bien](https://jqueryui.com/)
 
 ### UX? UI?
-![UX UI](http://blog.lunaweb.fr/wp-content/uploads/2013/02/UX-UI-Infographie.png)
-* [Comprendre la différence en quelques images] (http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/)
+[UX UI](http://blog.lunaweb.fr/wp-content/uploads/2013/02/UX-UI-Infographie.png)
+[Comprendre la différence en quelques images](http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/)
 
 #### Exercices à rendre dimanche
-* [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
-* [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
+* [Colors](https://github.com/SimplonSt-Gaudens/jq-colors)
+* [La revanche du quatre-quarts](https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
 ## Vendredi  
 ### La vie du codeur  
-* [Cycle de vie du dev] (http://maitre-du-monde.fr/talks/master2student.html)  
+* [Cycle de vie du dev](http://maitre-du-monde.fr/talks/master2student.html)  
 
 ### Un peu de jQuery pour finir la semaine
-* [Et si vous n'aviez pas besoin de jQuery?] (http://youmightnotneedjquery.com/)
+* [Et si vous n'aviez pas besoin de jQuery?](http://youmightnotneedjquery.com/)
 
 ### Plein de liens
-* [L'auto-complétion dans votre terminal!] (http://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/)
-* [Marre de saisir vos login/mdp pour github?] (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
-* [Petit récap sur les fonctions javascript] (http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
-* [Du javascript partout] (http://www.javascriptoo.com/)
-* [Encore plus de javascript] (https://alligator.io/)
-* [Et toujours des tutos!] (http://www.tutset.com/)
-* [Awesome!] (https://github.com/sindresorhus/awesome)
+* [L'auto-complétion dans votre terminal!](http://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/)
+* [Marre de saisir vos login/mdp pour github?](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+* [Petit récap sur les fonctions javascript](http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
+* [Du javascript partout](http://www.javascriptoo.com/)
+* [Encore plus de javascript](https://alligator.io/)
+* [Et toujours des tutos!](http://www.tutset.com/)
+* [Awesome!](https://github.com/sindresorhus/awesome)
 
 
 
