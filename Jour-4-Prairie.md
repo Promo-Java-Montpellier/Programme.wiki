@@ -1,6 +1,7 @@
 ## Javascript
 
 ### Prenez le temps de comprendre les avantages du pair programming
+
 [Pair programming le référentiel des pratiques agiles](http://referentiel.institut-agile.fr/pairing.html)
 
 [Github](https://openclassrooms.com/fr/courses/2342361-gerez-votre-code-avec-git-et-github) (Déjà mis mais pour vous rappeler que c'est important :-)
