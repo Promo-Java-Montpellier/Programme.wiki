@@ -61,7 +61,7 @@ Pensez Agile ! Définissez bien les tâches de chacun ! Utilisez GIT !!
 
 les groupes : 
 * Ruben, Medhi, Nicolas, Eric, Justine.
-* Paul, Iohanna, Guillaume,Thibault, Romain
+* Paul, Ioanna, Guillaume,Thibault, Romain
 * Kévin, Sabrina, Benjamin, Lucas, Pablo 
 
 **A rendre avant dimanche minuit!**
