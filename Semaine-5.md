@@ -72,9 +72,9 @@ Rendez-le pour dimanche
 
 
 #### Exercices à rendre dimanche
-* [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
-* [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
-* [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
+* [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
+* [Le bouton magique](https://github.com/SimplonSt-Gaudens/jquery-switcher)
+* [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
 ## Jeudi
 ### Le moment rassurant
