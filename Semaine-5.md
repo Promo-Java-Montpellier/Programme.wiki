@@ -61,14 +61,14 @@ Rendez-le pour dimanche
 * Avoir des outils pour les formulaires
 
 #### Plein de liens!
-* [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
-* [En bref] (http://putaindecode.io/fr/articles/js/de-jquery-a-vanillajs/)
-* [Codecademy] (https://www.codecademy.com/learn/jquery)
-* [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
-* [Tutoriels pour jQuery] (https://www.grafikart.fr/tutoriels/jquery)
+* [Présentation](http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
+* [En bref](http://putaindecode.io/fr/articles/js/de-jquery-a-vanillajs/)
+* [Codecademy](https://www.codecademy.com/learn/jquery)
+* [Site de référence](http://learn.jquery.com/about-jquery/how-jquery-works/)  
+* [Tutoriels pour jQuery](https://www.grafikart.fr/tutoriels/jquery)
 * openclassrooms est toujours votre ami (pas autant que google mais presque)
-* [RTFM : l'API jQuery] (http://api.jquery.com/)
-* [Mémento jQuery] (https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
+* [RTFM : l'API jQuery](http://api.jquery.com/)
+* [Mémento jQuery](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
 
 #### Exercices à rendre dimanche
