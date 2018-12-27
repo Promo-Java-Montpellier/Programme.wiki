@@ -7,8 +7,10 @@
 ### Présentation d'Agnès
 
 Exercice : créer un site pour une couturière qui veut se faire connaitre à travers un site.
-* Créer l'architecture du site avec des mockups
-diagramme et maquette
+* Créer l'architecture du site
+* créer la maquette du site (avec Dia)
+* Créer une charte graphique
+
 
 #### Sur votre page home : Les menus 
 * présentation des membres
