@@ -32,7 +32,7 @@ Je vous donne quelques sujets si rien ne vous vient à l'esprit pour chacun d'en
 #### Mercredi 2 janvier 2019 : Qu'est-ce qu'une base de données ? -> Benjamin
 #### Jeudi 3 : ES6 -> Kevin
 #### Vendredi 4 : Slim -> Medhi
-#### Lundi 5 : P5.js -> Sabrina
-#### Mardi 6 : Lumen -> Guillaume
-#### Mardi 7 : Materialize -> Pablo
-#### Mercredi 8 : Sass/Compass -> Romain
+#### Lundi 7 : P5.js -> Sabrina
+#### Mardi 8 : Lumen -> Guillaume
+#### Mercredi 9 : Materialize -> Pablo
+#### Jeudi 10 : Sass/Compass -> Romain
