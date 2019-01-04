@@ -69,6 +69,10 @@ Atelier pour savoir à quelles méthodes sommes-nous le plus orienté pour appre
 ###  
 
 ## Mercredi
+
+### Apprendre à apprendre
+Atelier pour savoir à quelles méthodes sommes-nous le plus orienté pour apprendre. (AUDITIF| VISUEL| KINESTHÉSIQUE)
+
 ### Atelier insertion
 
  Sylvie et Jean-François Sales (Responsable Simplon Occitanie Est | gérant Up to you | co-président de la mêlée de MPL)
