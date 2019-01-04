@@ -87,5 +87,5 @@ Your goal in this kata is to implement an difference function, which subtracts o
 
 
 ### Tout sur Flexbox pour ceux qui veulent en savoir plus.. C'est une mine d'or ! 
-* [Beaucoup de liens mais il y a moyen de trouver chaussures à son pied !](https://github.com/afonsopacifer/awesome-flexbox)
+* [Beaucoup de liens mais il y a moyen de trouver chaussure à son pied !](https://github.com/afonsopacifer/awesome-flexbox)
 
