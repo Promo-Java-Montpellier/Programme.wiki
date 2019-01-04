@@ -69,7 +69,10 @@ Atelier pour savoir à quelles méthodes sommes-nous le plus orienté pour appre
 ###  
 
 ## Mercredi
-### Atelier insertion avec Sylvie et Jean-François Sales (Responsable Simplon Occitanie Est | gérant Up to you | co-président de la mêlée de MPL)
+### Atelier insertion
+
+ Sylvie et Jean-François Sales (Responsable Simplon Occitanie Est | gérant Up to you | co-président de la mêlée de MPL)
+
 ## Jeudi
 ### Randori
 Your goal in this kata is to implement an difference function, which subtracts one list from another.
