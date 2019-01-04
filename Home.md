@@ -21,7 +21,7 @@ A vous de vous organisez en créant un fichier partagé par exemple pour déterm
 Le pont de noël : Le lundi 24 décembre
 Le pont du premier janvier : le lundi 31 janvier
 
-Une semaine est prévue en février à valider !
+Une semaine est prévue en février du 25 au 3 mars!
 
 
  
