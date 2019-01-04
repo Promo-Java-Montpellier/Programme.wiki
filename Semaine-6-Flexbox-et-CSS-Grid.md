@@ -54,9 +54,6 @@ En groupes de trois ou quatre, préparez le meilleur support possible pour faire
 * Trello
 
 ## Mardi
-### Apprendre à apprendre
-Atelier pour savoir à quelles méthodes sommes-nous le plus orienté pour apprendre. (AUDITIF| VISUEL| KINESTHÉSIQUE)
-
 
 ### Kata : décomposition en produit de facteurs premiers.
 * Rédigez une fonction expandedFirstForm qui développe un nombre en un produit de facteurs premiers.
@@ -65,8 +62,6 @@ Atelier pour savoir à quelles méthodes sommes-nous le plus orienté pour appre
         expandedFirstForm(12); // Should return '2*2*3'
         expandedFirstForm(42); // Should return '2*3*7'
         expandedFirstForm(240); // Should return '2*2*2*2*3*5' 
-
-###  
 
 ## Mercredi
 
