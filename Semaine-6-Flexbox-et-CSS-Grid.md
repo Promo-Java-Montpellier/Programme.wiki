@@ -5,7 +5,7 @@
 
 ## Objectifs
 
-* Vous amenez à commencer l'ébauche du site de la couturière en utilisant les outils CSS en vous basant sur les maquettes effectuées.
+* Vous amener à commencer l'ébauche du site de la couturière en utilisant les outils CSS en vous basant sur les maquettes effectuées.
 * Utiliser Flexbox et CSS Grid 
 * Utiliser [Trello](https://www.youtube.com/watch?v=DqmXYPNrHcw)
 
@@ -42,10 +42,11 @@ CSS Grid est un module de la spécification CSS permettant de gérer l'alignemen
 * [Grid par l'exemple en vidéo](https://www.youtube.com/playlist?list=PLQkVA6z3dFvbnBJetfYDAF3-cG_ubgdZR)
 
 ### Flex VS CSS Grid : les consignes
-En groupes de trois ou quatre, préparez le meilleur support possible pour faire découvrir Flex et CSS Grid, leurs différences et complémentarités.
+En groupes de trois ou quatre, préparez la meilleure ébauche (site de la couturière) possible pour faire découvrir Flex et CSS Grid, leurs différences et complémentarités.
 * Comment les utiliser?
 * Avec quels navigateurs?
 * Comment les comparer?
+Les groupes qui auront préparé avec Flex présenteront leur travail à ceux qui auront fait Grid et vice versa.
 
 
 #### Livrables à chaque fin de journée par mail avec les liens Github et Trello de chaque équipe (désigner en début de projet qui fera le PPP)
@@ -55,7 +56,7 @@ En groupes de trois ou quatre, préparez le meilleur support possible pour faire
 
 ## Mardi
 
-### Kata : décomposition en produit de facteurs premiers.
+### Kata en Java : décomposition en produit de facteurs premiers.
 * Rédigez une fonction expandedFirstForm qui développe un nombre en un produit de facteurs premiers.
 * **Exemple :** 
 
@@ -73,7 +74,7 @@ Atelier pour savoir à quelles méthodes sommes-nous le plus orienté pour appre
  Sylvie et Jean-François Sales (Responsable Simplon Occitanie Est | gérant Up to you | co-président de la mêlée de MPL)
 
 ## Jeudi
-### Randori
+### Randori en Java 
 Your goal in this kata is to implement an difference function, which subtracts one list from another.
 
 * It should remove all values from list a, which are present in list b.
@@ -83,6 +84,9 @@ Your goal in this kata is to implement an difference function, which subtracts o
 * If a value is present in b, all of its occurrences must be removed from the other:
 
 ```difference([1,2,2,2,3],[2]) == [1,3]```
+
+## Vendredi présentation de vos travaux et échanges sur les 2 procédés.
+
 
 
 ### Tout sur Flexbox pour ceux qui veulent en savoir plus.. C'est une mine d'or ! 
