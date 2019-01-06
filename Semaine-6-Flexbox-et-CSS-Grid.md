@@ -85,7 +85,9 @@ Your goal in this kata is to implement an difference function, which subtracts o
 
 ```difference([1,2,2,2,3],[2]) == [1,3]```
 
-## Vendredi présentation de vos travaux et échanges sur les 2 procédés.
+## Vendredi 
+
+Présentation de vos travaux et échanges sur les 2 procédés.
 
 
 
