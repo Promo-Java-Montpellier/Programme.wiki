@@ -91,6 +91,6 @@ Présentation de vos travaux et échanges sur les 2 procédés.
 
 
 
-### Tout sur Flexbox pour ceux qui veulent en savoir plus.. C'est une mine d'or ! 
+### Tout sur Flexbox pour ceux qui veulent en savoir plus.. C'est une mine d'or !
 * [Beaucoup de liens mais il y a moyen de trouver chaussure à son pied !](https://github.com/afonsopacifer/awesome-flexbox)
 
