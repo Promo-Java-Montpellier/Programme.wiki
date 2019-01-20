@@ -1,6 +1,6 @@
 
 
-# Savoir Gérer les évolutions front efficacement 
+# Savoir gérer les évolutions front efficacement 
 
 Reprendre le site couturière : implémenter les pages web avec le moteur de template Vuejs
 
