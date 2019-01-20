@@ -140,7 +140,7 @@ Et des frameworks comme ça, il y en a plusieurs :
 * Randori
 * Projet : Continuez sur SASS et VueJs
 
-#### Randori 
+#### Randori (en js)
 Prendre un caractère tous les deux caractères, pour créer une nouvelle chaîne de caractères à concaténer à ce qui reste de la première. 
 
 Exemples de cryptage :
