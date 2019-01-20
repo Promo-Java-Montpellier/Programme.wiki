@@ -23,7 +23,7 @@ Reprendre le site couturière : implémenter les pages web avec le moteur de tem
 ## Prérequis
 
 - Un server Web pour servir les pages html en local sur votre ordi
-    - [nodejs](https://nodejs.org/en/) 
+- [nodejs](https://nodejs.org/en/) 
  - [expressjs](http://expressjs.com)
  - [local-web-server](https://www.npmjs.com/package/local-web-server)
 - package manager
