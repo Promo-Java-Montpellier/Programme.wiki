@@ -54,7 +54,7 @@ Petit rappel ;) > Attention à l'emplacement de vos scripts dans votre HTML, cel
 * [Bref, lisez tout ce qu'il y a sur Javascript.isSexy](http://javascriptissexy.com/)
 
 
-#### Exercice : créer une Todo list avec VueJs
+## Exercice : créer une Todo list avec VueJs
 Vos étapes
 * Faire marcher une page HTML avec VueJs.
 * Afficher une liste
