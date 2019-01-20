@@ -5,7 +5,7 @@
 
 ### Reprendre le site couturière : implémenter les pages web avec le moteur de template Vuejs
 
-* Choisissez vos sujets de présentation (quels duos présentent quoi et quand ? sachant qu'il en faut une tous les jours)
+### Choisissez vos sujets de présentation (quels duos présentent quoi et quand ? sachant qu'il en faut une tous les jours)
 
 ## Objectifs : 
 * Apprendre à faciliter les évolutions du site
