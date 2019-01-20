@@ -15,7 +15,7 @@ Reprendre le site couturière : implémenter les pages web avec le moteur de tem
 
 ## Compétences visées :
 * Aborder un framework JS pour créer les templates
-* Apprendre à ne pas dupliquer le code commun à chaque page (exemple Navbar, footer et aussi les blocs que vous avez créés où il n'y a juste que le contenu qui change. etc)
+* Apprendre à ne pas dupliquer le code commun à chaque page (exemple Navbar, footer et aussi les blocs que vous avez créés où il n'y a juste que le contenu qui change d'une page à l'autre. etc)
 * Apprendre un préprocesseur CSS
 * Utiliser les outils de travail Agile (Stand up, Trello, post it, pair programming, PPP (Produit, Prévu, Problèmes)
 
