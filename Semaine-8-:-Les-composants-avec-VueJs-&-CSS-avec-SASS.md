@@ -38,7 +38,7 @@
 * Débrief suite à la réunion client : organisation des équipes pour atteindre les objectifs fixés par le client.
     * Installation des prérequis,
     * installer un server web local 
-    * du framework VueJs,
+    * Le framework VueJs,
     * configuration de l'IDE
     * ...
 
