@@ -3,7 +3,7 @@
 # Savoir gérer les évolutions front efficacement.
 ## Pensez à compléter votre Wiki avec vos nouveaux acquis. Valable pour tout. (front et back)
 
-Reprendre le site couturière : implémenter les pages web avec le moteur de template Vuejs
+### Reprendre le site couturière : implémenter les pages web avec le moteur de template Vuejs
 
 * Choisissez vos sujets de présentation (quels duos présentent quoi et quand ? sachant qu'il en faut une tous les jours)
 
@@ -19,7 +19,7 @@ Reprendre le site couturière : implémenter les pages web avec le moteur de tem
 * Apprendre un préprocesseur CSS
 * Utiliser les outils de travail Agile (Stand up, Trello, post it, pair programming, PPP (Produit, Prévu, Problèmes)
 
-##### Tous les soirs 1/4 d'heure avant la fin de la journée, écrire le PPP au client
+### Tous les soirs 1/4 d'heure avant la fin de la journée, écrire le PPP au client
 
 ## Prérequis
 
