@@ -6,13 +6,13 @@ Reprendre le site couturière : implémenter les pages web avec le moteur de tem
 
 * Choisissez vos sujets de présentation (quels duos présentent quoi et quand ? sachant qu'il en faut une tous les jours)
 
-## Objectif : 
+## Objectifs : 
 * Apprendre à faciliter les évolutions du site
 * Rechercher l'efficacité : obtention rapide d'un résultat
 * Apprendre à maitriser son environnement de travail (pas de replit mais avec votre IDE)
 * Premiers pas vers un framework JS
 
-## compétences visées :
+## Compétences visées :
 * Aborder un framework JS pour créer les templates
 * Apprendre à ne pas dupliquer le code commun à chaque page (exemple Navbar, footer et aussi les blocs que vous avez créés où il n'y a juste que le contenu qui change. etc)
 * Apprendre un préprocesseur CSS
