@@ -1,6 +1,7 @@
 
 
-# Savoir gérer les évolutions front efficacement 
+# Savoir gérer les évolutions front efficacement.
+## Pensez à compléter votre Wiki avec vos nouveaux acquis. Valable pour tout. (front et back)
 
 Reprendre le site couturière : implémenter les pages web avec le moteur de template Vuejs
 
