@@ -2,7 +2,7 @@ Welcome to the Programme wiki !
 
 # Rendu
 ___
-> * N'oubliez pas pour chaque rendu de bien mettre Christian (cjuhel.ext.simplon.co) et moi(gpailha@simplon.co) et de déposer le tout sur votre github! 
+> * N'oubliez pas pour chaque rendu de bien mettre Agnès (acourde.ext.simplon.co) et(gpailha@simplon.co) et de déposer le tout sur votre github! 
 
 > * Un exo = un repo!
 > * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
