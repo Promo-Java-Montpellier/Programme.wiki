@@ -4,17 +4,16 @@
 
 Reprendre le site couturière : implémenter les pages web avec le moteur de template Vuejs
 
-* Choisissez vos sujets de présentation individuelle (quels duos présentent quoi et quand ? sachant qu'il en faut une tous les jours)
+* Choisissez vos sujets de présentation (quels duos présentent quoi et quand ? sachant qu'il en faut une tous les jours)
 
 ## Objectif : 
 * Apprendre à faciliter les évolutions du site
 * Rechercher l'efficacité : obtention rapide d'un résultat
-* Apprendre à maitriser son environnement de travail (plus de replit mais avec votre IDE)
+* Apprendre à maitriser son environnement de travail (pas de replit mais avec votre IDE)
 * Premiers pas vers un framework JS
 
 ## compétences visées :
-
-* Apprendre un framework JS pour créer les templates
+* Aborder un framework JS pour créer les templates
 * Apprendre à ne pas dupliquer le code commun à chaque page (exemple Navbar, footer et aussi les blocs que vous avez créés où il n'y a juste que le contenu qui change. etc)
 * Apprendre un préprocesseur CSS
 * Utiliser les outils de travail Agile (Stand up, Trello, post it, pair programming, PPP (Produit, Prévu, Problèmes)
@@ -35,7 +34,7 @@ Reprendre le site couturière : implémenter les pages web avec le moteur de tem
 * Stand up
 * Présentation
 * Réunion de travail avec le client  : Passage en revue des projets, fixation des prochains objectifs (timebox de 20' : le client est pressé, exigeant, il paie pour avoir ce qu'il veut.)
-* Débrief suite à la réunion client : organisation des équipes pour atteindre les objectifs fixés par le client (1 ou 2 timebox de 45') 
+* Débrief suite à la réunion client : organisation des équipes pour atteindre les objectifs fixés par le client.
     * Installation des prérequis,
     * installer un server web local 
     * du framework VueJs,
@@ -92,7 +91,7 @@ Transformer vos pages HTML en templates avec VueJs
 
 #### Après midi : 
 
-Transformez vos CSS avec SASS et soyez prêts à pouvoir modifier rapidement en live tout ce que vous demandera le client lors du RDV vendredi
+Transformez vos CSS avec SASS et soyez prêts à pouvoir modifier rapidement en live tout ce que vous demandera le client lors du prochain rendez-vous.
 
 
 #### Sass et Compass (un peu de lecture)
