@@ -163,5 +163,5 @@ function decrypter(encryptedText, n)
 * Projet : Rdv Client 
 
 #### 14 heures rendez-vous avec le client.
-Vous devrez être capable de démontrer que vous pouvez facilement et rapidement modifier le template d'une page, suivant les attentes du client qui auront sûrement changées ;)
+Vous devrez être capable de démontrer que vous pouvez facilement et rapidement modifier le template d'une page, suivant les attentes du client qui auront sûrement changé ;)
 
