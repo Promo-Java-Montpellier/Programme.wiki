@@ -140,20 +140,6 @@ Et des frameworks comme ça, il y en a plusieurs :
 * Randori
 * Projet : Continuez sur SASS et VueJs
 
-#### Randori (en js)
-Prendre un caractère tous les deux caractères, pour créer une nouvelle chaîne de caractères à concaténer à ce qui reste de la première. 
-
-Exemples de cryptage :
-```  
-"This is a test!", 1 -> "hsi  etTi sats!"
-"This is a test!", 2 -> "hsi  etTi sats!" -> "s eT ashi tist!"
-```  
-
-Ecrivez deux fonctions : 
-```  
-function crypter(text, n)
-function decrypter(encryptedText, n)
-```  
 
 #### Vendredi
 
