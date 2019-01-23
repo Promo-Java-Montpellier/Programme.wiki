@@ -86,12 +86,6 @@ Transformer vos pages HTML en templates avec VueJs
 * Correction exos Java avec Agnès
 * Projet : les préprocesseurs Css : Saas
 
-#### Matin
-
-* Correction des exos de la semaine dernière avec Agnès (Java)
-
-#### Après midi : 
-
 Transformez vos CSS avec SASS et soyez prêts à pouvoir modifier rapidement en live tout ce que vous demandera le client lors du prochain rendez-vous.
 
 
