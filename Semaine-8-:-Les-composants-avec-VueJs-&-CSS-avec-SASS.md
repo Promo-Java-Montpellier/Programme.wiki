@@ -61,8 +61,6 @@ Vos étapes
 * Afficher une liste
 * Supprimer ou ajouter dynamiquement un élément à la liste 
 
-**!! A rendre pour dimanche. !!**
-
 ### Mardi 
 
 * Stand up
