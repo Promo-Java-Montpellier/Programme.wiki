@@ -1,8 +1,6 @@
-
 ## this week : 
 
-- https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-9-:-Java-objet
-
+[Semaine 9 : POO](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-9-:-Java-objet)
 
 ## Coming soon
 
