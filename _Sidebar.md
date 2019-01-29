@@ -4,5 +4,5 @@
 
 ## Coming soon
 
-- semaine 10 : ~ ~ PHP ~ ~
+- semaine 10 : ~~PHP~~
 - semaine 11 : Evénements JS + Java
