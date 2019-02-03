@@ -67,7 +67,7 @@ Pour cette journée:
 * Découvrir le DOM : DOM Document Objet Model
 * Ajouter un élément dans le html via du javascript
 * Utiliser une librairie pour faciliter ces opérations
-    * savoir ajouter une librairie tierce dans un projet
+* savoir ajouter une librairie tierce dans un projet
 
 #### Kata
 * ...à venir
