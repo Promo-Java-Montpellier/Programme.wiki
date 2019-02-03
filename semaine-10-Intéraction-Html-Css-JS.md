@@ -37,7 +37,8 @@ Pour cette journée:
     
 #### Exercices :
 * Créer le template contenant la liste de films avec les données suivantes
-    * Un titre
+
+* Un titre
     * Acteurs
     * L'année de sortie
     * Le synopsis
