@@ -1,6 +1,6 @@
 ## This week : 
 
-[Semaine 10 : Js + Ajax](#)
+Semaine 10 : intéraction HTML et Js (DOM)
 
 ## Coming soon
 
