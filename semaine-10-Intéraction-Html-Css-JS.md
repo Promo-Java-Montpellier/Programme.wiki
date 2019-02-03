@@ -2,7 +2,7 @@
 **Etre capable d'interroger une source de données externe et la mettre en forme dans du HTML**
 **Etre capable de tavailler en autonomie en situation d'enteprise**
 
-## Compétences du référentiel tazvaillées cette semaine:
+## Compétences du référentiel travaillées cette semaine:
 * Maquetter une application
 * Réaliser une interface statique et adaptable
 * Développer une interface utilisateur web dynamique
@@ -23,16 +23,17 @@ Reportez-vous au repos du JS dans le Github
 Pour cette journée: 
 * Créer une maquette avant de coder : Regarder [themovieDB](https://www.themoviedb.org) pour vous inspirer.
 * Vous devrez prérarer le template HTML avec une liste de films.
-* Vous aurez à constuire une stucture de données en JS et apprendre à la manipuler au travers de quelques exercices.
+* Vous aurez à constuire une stucture de données en JS
+* Apprendre à la manipuler au travers de quelques exercices.
 
 #### Compétences à acquérir, renforcer et utiliser pour réussir à atteindre l'objectif :
-* Savoir découper son travail en petits pas.
+* Savoir découper son travail en petits pas. Utiliser les post it ou autres éléments que vous connaissez
 * Savoir choisir la bonne mise en forme pour une liste en html (ul/li ou tableaux ou flexbox ou gridcss)
-* Connaître les types de données en js et savoir déclarer des variables avec des valeurs de différents types [Data Types](https://www.w3schools.com/js/js_datatypes.asp) 
+* Connaître les types de données en JS et savoir déclarer des variables avec des valeurs de différents types [Data Types](https://www.w3schools.com/js/js_datatypes.asp) 
 * Savoir créer des structures plus complexes de données, (des listes d'entiers, d'objets, de string, un objet contenant du texte, des entiers, des dates)
 * Créer un [objet avec un litéral (initialisateur)](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Opérateurs/Initialisateur_objet)
 * Accéder aux [propriétés d'un objet](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Utiliser_les_objets)    
-* Savoir faire des boucles sur les listes avec les [methodes de l'objet tableau](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array), notamment avec [forEach](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array/forEach) 
+* Savoir faire des boucles sur les listes avec les [méthodes de l'objet tableau](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array), notamment avec [forEach](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array/forEach) 
     
 #### Exercices :
 * Créer le template contenant la liste de films avec les données suivantes
@@ -69,12 +70,11 @@ Pour cette journée:
     * savoir ajouter une librairie tierce dans un projet
 
 #### Kata
-* ...(à ajouter) en rapport avec le sujet
+* ...à venir
 
 #### Exercices :
-* ...(à compléter : trouver des exercices d'entrainement)
 * Intéraction DOM/JS/HTML/CSS
-* Créer une nouvelle page dynamique en remplacer la liste des films dans le template html par un remplissage effectué par du javascript en utlisant tous les films de la stuctue de donnée.
+* Créer une nouvelle page dynamique en remplacer la liste des films dans le template html par un remplissage effectué par du javascript en utilisant tous les films de la structure de données.
 
 #### Rendu :
 * ppp de la journée (impérativement) 
@@ -85,45 +85,37 @@ Pour cette journée:
 
 #### Consignes :
 Pour cette journée: 
-* Vous travaillerez en autonomie.
 * Vous devrez utiliser la page dynamique.
 * Vous devez savoir interagir avec des services de données externe.
 
-#### Compétences à acquérir ou renforcer et utilser pour réussir à atteindre l'objectif :
-* Qu'est-ce qu'une API ? ( ajoute des lien  + présentation)
+#### Compétences à acquérir ou renforcer et utiliser pour réussir à atteindre l'objectif :
+* Qu'est-ce qu'une API ?(lien et présentation à venir)
 * Découvrir [TheMovieDB](https://www.themoviedb.org/?language=fr-FR) et son [API](https://www.themoviedb.org/documentation/api?language=fr-FR)
 * Récupérer une clé pour pouvoir utiliser le service
-* Utiliser Postman pour requeter le service
-* Savoir faire une requête Ajax depuis le javascript en javascipt et récupérer les données (ajouter une page ds le dépot JS sur AJAX)
+* Utiliser Postman pour requêter le service
+* Savoir faire une requête Ajax en javascipt natif et récupérer les données (liens sur Github Ajax à venir)
 * Savoir utiliser un librairie tierce pour faciliter la récupération des données
 
 #### Exercices :
 * Intéraction DOM/JS/HTML/CSS
-* ...(à compléter : trouver des exercices d'entrainement sur Ajax)
 * Créer une nouvelle page dynamique et remplacer la liste des films dans le template html par un remplissage effectué 
-par du javascript en utlisant tous les films de la structure de donnée. ce qui est nouveau c'est qu'on va rajouter des images.
+par du javascript en utilisant tous les films de la structure de données. Ce qui est nouveau c'est qu'on va rajouter des images.
 
 #### Rendu :
 * ppp de la journée (impérativement) 
 * La page html dynamique
 
 ### Jeudi
-#### Objectif : Integrer vos pages créées dans un site 
+#### Objectif : Intégrer vos pages créées dans un site 
 Contexte : Création d'une FILMOTHEQUE, un site de gestion de film. 
 
 #### Consignes :
-Pour cette journée: 
-* Vous travaillerez en autonomie.
-* Créér une maquette pour ce site
 * Créer de nouvelles fonctionnalités 
 * Créer un menu pour lier les pages
 * Améliorer le visuel de votre application.
 
-#### Compétences à acquérir ou renforcer et utilser pour réussir à atteindre l'objectif :
-* Créer un site dynamique
-
 #### Randori
-* ...(à ajouter)
+* ...à venir
 
 #### exercices :
 * Présenter le détail d'un film
@@ -136,12 +128,6 @@ Pour cette journée:
 * ppp de la journée (impérativement) 
 * Votre site avec ses nouvelles fonctionnalités...
 
-### Vendedi
+### Vendredi
 
-#### Présentation et rendus
-
-a quoi sert le PPP 
-
-La veille on aura identifier ceux qui ont des soucis notables, en communiquant individeullement et ponctuellement
-Le lendemain matin au stand up fait un débrief des PPP endus la veille
-Solution aux éventuels problèmes : on demande qui peut apporter une solution
+#### Présentations de chaque projet et debriefing
