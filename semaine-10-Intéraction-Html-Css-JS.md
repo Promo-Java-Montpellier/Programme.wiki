@@ -38,9 +38,9 @@ Pour cette journée:
 #### Exercices :
 * Créer le template contenant la liste de films avec les données suivantes
    * Un titre
-    * Acteurs
-     * L'année de sortie
-      * Le synopsis
+   * Acteurs
+   * L'année de sortie
+   * Le synopsis
 * Créer la structure de données en JS
 * Afficher tous les titres de la liste
 * Ajouter une propriété 'entrées' (le nombre d'entrées au box office) et [filtrer](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array/filter) les films ayant plus de 1000 entrées 
