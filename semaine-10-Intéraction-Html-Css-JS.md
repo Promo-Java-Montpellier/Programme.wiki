@@ -17,7 +17,7 @@ Tous les soirs avant 17h nous envoyer par mail le ppp de la journée.
 **Objectif de la journée : Préparer l'interaction entre Javascipt, Html et css via le DOM** 
 
 Vous avez déjà acquis nombre de ces connaissances de base avec java et vous allez pouvoir les appliquer dans le javascript.
-Reportez-vous au repos du JS dans le Github
+Reportez-vous au repo du JS dans le Github
 
 #### Consignes :
 Pour cette journée: 
