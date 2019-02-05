@@ -75,6 +75,27 @@ Pour cette journée:
 #### Exercices :
 * Intéraction DOM/JS/HTML/CSS
 * Créer une nouvelle page dynamique en remplacer la liste des films dans le template html par un remplissage effectué par du javascript en utilisant tous les films de la structure de données.
+* Rajouter des films en début de liste
+* Rajouter un titre avant la liste de film
+* Rajouter un Copyright après la liste de film
+
+### Que fait le InsertAdjacenText ?
+( https://developer.mozilla.org/fr/docs/Web/API/Element/insertAdjacentText)
+
+#### Exercices
+* Ajouter un id au span copyright
+* Ajouter un @ au tout début de la phrase
+* Ajouter le nom de la société à la fin de la phrase
+* Comment l'écrit-on entre des balises ?
+* Rajouter une balise H2 avec un id avant les films
+
+### Intéraction avec le CSS
+#### Mettre le sous titre en couleur
+(https://developer.mozilla.org/en-US/docs/Web/API/CSS_Object_Model/Using_dynamic_styling_information)
+(https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/style)
+(https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference)
+* Cibler le sousTitre en l'afficher en rouge
+* Transformer le curseur en main au passage sur l'élément
 
 #### Rendu :
 * ppp de la journée (impérativement) 
