@@ -96,6 +96,13 @@ Pour cette journée:
 (https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference)
 * Cibler le sousTitre en l'afficher en rouge
 * Transformer le curseur en main au passage sur l'élément
+* Colorier l'élément au passage de la souris 
+
+### Bonus
+#### Interactions avec la souris
+* Rajouter des actions quand on click sur le sousTitre avec une alerte
+* Ouvrir une page web quand on clique sur le copyright
+(https://developer.mozilla.org/en-US/docs/Web/API/Window/open)
 
 #### Rendu :
 * ppp de la journée (impérativement) 
