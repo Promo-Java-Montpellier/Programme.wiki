@@ -22,8 +22,8 @@ Reportez-vous au repo du JS dans le Github
 #### Consignes :
 Pour cette journée: 
 * Créer une maquette avant de coder : Regarder [themovieDB](https://www.themoviedb.org) pour vous inspirer.
-* Vous devrez prérarer le template HTML avec une liste de films.
-* Vous aurez à constuire une stucture de données en JS
+* Vous devrez préparer le template HTML avec une liste de films.
+* Vous aurez à construire une structure de données en JS
 * Apprendre à la manipuler au travers de quelques exercices.
 
 #### Compétences à acquérir, renforcer et utiliser pour réussir à atteindre l'objectif :
@@ -119,8 +119,9 @@ Utiliser une API permet donc d’utiliser un programme existant plutôt que de l
 * Découvrir [TheMovieDB](https://www.themoviedb.org/?language=fr-FR) et son [API](https://www.themoviedb.org/documentation/api?language=fr-FR)
 * Récupérer une clé pour pouvoir utiliser le service
 * Utiliser Postman pour requêter le service
+* [Postman à quoi ça sert]()https://blog.ippon.fr/2015/01/30/postman-le-client-pour-api-web-qui-vous-fera-oublier-les-autres/
 * Savoir faire une requête Ajax en JavaSrcipt natif et récupérer les données
-* Savoir utiliser un librairie tierce pour faciliter la récupération des données
+* Savoir utiliser une librairie tierce pour faciliter la récupération des données
 
 #### Exercices
 * Rajouter l'image du film
@@ -148,9 +149,6 @@ Contexte : Création d'une FILMOTHEQUE, un site de gestion de film.
 * Créer de nouvelles fonctionnalités 
 * Créer un menu pour lier les pages
 * Améliorer le visuel de votre application.
-
-#### Randori
-* ...à venir
 
 #### exercices :
 * Présenter le détail d'un film
