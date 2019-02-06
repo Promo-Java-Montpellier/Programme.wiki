@@ -122,11 +122,21 @@ Utiliser une API permet donc d’utiliser un programme existant plutôt que de l
 * Savoir faire une requête Ajax en javascipt natif et récupérer les données (liens sur Github Ajax à venir)
 * Savoir utiliser un librairie tierce pour faciliter la récupération des données
 
-#### Exercices :
-* Intéraction DOM/JS/HTML/CSS
-* Créer une nouvelle page dynamique et remplacer la liste des films dans le template html par un remplissage effectué 
-par du javascript en utilisant tous les films de la structure de données. Ce qui est nouveau c'est qu'on va rajouter des images.
 
+* Intéraction DOM/JS/HTML/CSS
+#### Exercices
+* Rajouter l'image du film
+* Créer une page pour afficher le détail d'un film
+* Créer des liens sur les films de la liste pour les lier au détail d'un film
+* Créer une page pour afficher le détail d'un acteur
+* Créer des liens sur les acteurs dans la page détail film vers la page détail acteur
+### Bonus
+
+
+* Utiliser La librairie JQuery et remplacer tout le code natif 
+    * pour effectuer la requête ajax
+    * pour effectuer les intéractions avec le DOM (afficher la liste de film,...)
+ 
 #### Rendu :
 * ppp de la journée (impérativement) 
 * La page html dynamique
