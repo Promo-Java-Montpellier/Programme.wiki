@@ -69,9 +69,6 @@ Pour cette journée:
 * Utiliser une librairie pour faciliter ces opérations
 * savoir ajouter une librairie tierce dans un projet
 
-#### Kata
-* ...à venir
-
 #### Exercices :
 * Intéraction DOM/JS/HTML/CSS
 * Créer une nouvelle page dynamique en remplacer la liste des films dans le template html par un remplissage effectué par du javascript en utilisant tous les films de la structure de données.
@@ -117,7 +114,8 @@ Pour cette journée:
 * Vous devez savoir interagir avec des services de données externe.
 
 #### Compétences à acquérir ou renforcer et utiliser pour réussir à atteindre l'objectif :
-* Qu'est-ce qu'une API ?(lien et présentation à venir)
+* Qu'est-ce qu'une [API](https://www.agencedebord.com/api-definition-utilisation/) ? 
+Utiliser une API permet donc d’utiliser un programme existant plutôt que de le re-développer. C’est donc un grand gain de temps à la clé.
 * Découvrir [TheMovieDB](https://www.themoviedb.org/?language=fr-FR) et son [API](https://www.themoviedb.org/documentation/api?language=fr-FR)
 * Récupérer une clé pour pouvoir utiliser le service
 * Utiliser Postman pour requêter le service
