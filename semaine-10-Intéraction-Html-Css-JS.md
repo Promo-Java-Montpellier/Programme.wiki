@@ -119,17 +119,16 @@ Utiliser une API permet donc d’utiliser un programme existant plutôt que de l
 * Découvrir [TheMovieDB](https://www.themoviedb.org/?language=fr-FR) et son [API](https://www.themoviedb.org/documentation/api?language=fr-FR)
 * Récupérer une clé pour pouvoir utiliser le service
 * Utiliser Postman pour requêter le service
-* Savoir faire une requête Ajax en javascipt natif et récupérer les données (liens sur Github Ajax à venir)
+* Savoir faire une requête Ajax en JavaSrcipt natif et récupérer les données
 * Savoir utiliser un librairie tierce pour faciliter la récupération des données
 
-
-* Intéraction DOM/JS/HTML/CSS
 #### Exercices
 * Rajouter l'image du film
 * Créer une page pour afficher le détail d'un film
 * Créer des liens sur les films de la liste pour les lier au détail d'un film
 * Créer une page pour afficher le détail d'un acteur
 * Créer des liens sur les acteurs dans la page détail film vers la page détail acteur
+
 ### Bonus
 
 
