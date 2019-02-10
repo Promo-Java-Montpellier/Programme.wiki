@@ -1,5 +1,9 @@
 # java
 
+Cette semaine va se dérouler en deux étapes : 
+- Bien comprendre les classes, l'héritage et les interfaces (non graphique)
+- Réaliser une interface graphique avec des interactions simples.
+
 Les tutos à suivre :
 
 ## L'objet : 
@@ -39,4 +43,8 @@ https://openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/23108-
 
 Suivre les parties de 1 jusqu'à 5
 Réaliser la calculatrice sans regarder la correction.
+
+### Travail à rendre en fin de semaine : 
+
+Réalisation d'un Tamagotchi avec son interface graphique.
 
