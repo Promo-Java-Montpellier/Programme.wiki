@@ -1,8 +1,8 @@
 # java
 
 Cette semaine va se dérouler en deux étapes : 
-- Bien comprendre les classes, l'héritage et les interfaces (non graphique)
-- Réaliser une interface graphique avec des interactions simples.
+- Etape 1 : Bien comprendre les classes, l'héritage et les interfaces (non graphique)
+- Etape 2 : Réaliser une interface graphique avec des interactions simples.
 
 Les tutos à suivre :
 
