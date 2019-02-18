@@ -40,3 +40,6 @@ ___
 Ce projet consiste à reproduire la page d’accueil du site [spotify](https://www.spotify.com/fr/).
 Réaliser   la   maquette   (wireframe)   de   votre   page   internet   au   format   papier   en   respectant la  demande.
 Pour cela, décomposez aussi précisément que possible la page.
+
+
+Pour l'évaluation java : [Click me](https://github.com/Promo-Java-Montpellier/java/blob/master/Evaluation-2.pdf) 
