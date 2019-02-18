@@ -23,7 +23,6 @@ Apprendre à gérer un projet efficacement.
 - Le projet est bien présent dans un repo github dont le lien est fourni par l’apprenant.
 - Les différents commits réalisés correspondent bien aux différentes étapes du projet. (un commit par fonctionnalité et non pas un seul commit pour tout le projet)
 - L’adresse web de la page internet est fournie. 
-- La page internet est bien publique.
 - La page est lisible sur plusieurs navigateurs. 
 - L’adresse web de la page internet se trouve bien dans le readme du repo github.
 - La page internet correspond bien à la maquette réalisée.
