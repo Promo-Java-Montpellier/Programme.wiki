@@ -1,16 +1,18 @@
 ## This week : 
-
-[Semaine 11 : POO & Interface Graphique](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-11)
+[Semaine 12 : Evaluations](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-12-:-Evaluations)
 
 ## Coming soon
 
-- semaine 12 : Géna
-- semaine 13 : MySQL
-
-Attention : Programme susceptible d'être modifié.
+- Vacances de Février du 25.02 au 1.03
+- Semaine 13 : MySQL & Bases de données - du 4.03 au 8.03
+- Semaine 14 : M.V.C. (Modèle-Vue-Contrôleur) - du 11.03 au 15.03
+- Semaine 15 : C.R.U.D. (Create-Read-Update-Delete) - du 18.03 au 22.03
+- Semaine 16 : Création d'interfaces web dynamiques et performantes en Vue.JS - du 25.03 au 29.03
 
 ## Last week :
 
-[Semaine 9 : POO](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-9-:-Java-objet)
+[Semaine 11 : POO & Interface Graphique](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-11)
 
 [Semaine 10 : intéraction HTML et Js (DOM)](https://github.com/Promo-Java-Montpellier/Programme/wiki/semaine-10-Intéraction-Html-Css-JS) 
+
+[Semaine 9 : POO](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-9-:-Java-objet)
