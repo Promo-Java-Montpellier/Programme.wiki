@@ -3,8 +3,8 @@
 [Semaine 13 : BDD](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-13-:-BDD)
 ## Coming soon
 
-- Semaine 14 : M.V.C. (Modèle-Vue-Contrôleur) - du 11.03 au 15.03
-- Semaine 15 : C.R.U.D. (Create-Read-Update-Delete) - du 18.03 au 22.03
+- Semaine 14 : C.R.U.D. (Create-Read-Update-Delete) - du 11.03 au 15.03
+- Semaine 15 : M.V.C. (Modèle-Vue-Contrôleur) - du 18.03 au 22.03
 - Semaine 16 : Formulaire - du 25.03 au 29.03
 - Semaine 17 : Cookie et Session - du 1.04 au 05.04
 - Semaine 18 : CMS Wordpress et PrestaShop - du 8.04 au 12.04 
