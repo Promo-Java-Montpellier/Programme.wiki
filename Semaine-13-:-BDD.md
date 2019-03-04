@@ -9,7 +9,7 @@ Correction des exercices POO en JAVA
 
 ## Objectif de la semaine
 
-1- Initialisation aux bases de données, avec une mise au point sur le vocabulaire.
+1- Initiation aux bases de données, avec une mise au point sur le vocabulaire.
 
 2- Manipulation de base de données [TP1](https://github.com/Promo-Java-Montpellier/BDD/blob/master/TP1.md)
 
