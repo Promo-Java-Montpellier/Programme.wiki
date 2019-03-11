@@ -1,6 +1,6 @@
 ## This week : du 11.03 au 15.03
 
-[Semaine 14 : C.R.U.D](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-13-:-BDD)
+[Semaine 14 : C.R.U.D](https://github.com/Promo-Java-Montpellier/Programme/wiki/Semaine-14-:-CRUD)
 ## Coming soon
 
 - Semaine 15 : M.V.C. (Modèle-Vue-Contrôleur) - du 18.03 au 22.03
