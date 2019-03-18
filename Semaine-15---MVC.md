@@ -1,13 +1,13 @@
-# Pour Lundi
+## Pour Lundi
 
 - Faire le point sur le glossaire.
 - Valider le glossaire pour pouvoir faire les équipes, pour commencer le projet Nesti
 
-# Pour Mardi - vocabulaire
+## Pour Mardi - vocabulaire
 
 - Faire une liste des technologies ou des termes que vous avez rencontré en parcourant des annonces.
 
-# Pour Mercredi au plus tard - Récapitulatif des entreprises démarchées.
+## Pour Mercredi au plus tard - Récapitulatif des entreprises démarchées.
 
 Faire la liste des entreprises que vous avez contacté. 
 
@@ -19,7 +19,7 @@ Faire la liste des entreprises que vous avez contacté.
 
 
 
-# Pour aller plus loin 
+## Pour aller plus loin 
 
 Etudier l'XML : 
 [XML](https://needemand.com/keepsmiling2/index.php/s/pXHRMSJwG8YHFcZ)
