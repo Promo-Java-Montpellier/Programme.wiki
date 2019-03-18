@@ -1,13 +1,19 @@
-## Pour Lundi
+## Clôturer le glossaire
+
+Pour Lundi
 
 - Faire le point sur le glossaire.
 - Valider le glossaire pour pouvoir faire les équipes, pour commencer le projet Nesti
 
-## Pour Mardi - vocabulaire
+## Vocabulaire
+
+Pour Mardi 
 
 - Faire une liste des technologies ou des termes que vous avez rencontré en parcourant des annonces.
 
-## Pour Mercredi au plus tard - Récapitulatif des entreprises démarchées.
+## Récapitulatif des entreprises démarchées.
+
+Pour Mercredi au plus tard
 
 Faire la liste des entreprises que vous avez contacté. 
 
