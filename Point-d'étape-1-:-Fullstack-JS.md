@@ -39,4 +39,11 @@ Pas de panique :
 * Version en ligne (surge/heroku/...)
 * Repo github avec commits fréquents
 
-## Rendu par mail (ldevernay@simplon.co) avant mardi soir minuit!
+### Help
+En cas de souci, Alexandre est sur place pour vous répondre.
+Laurent (ldevernay@simplon.co) est dispo à distance.
+
+### Et ensuite?
+Pendant que vous enchaînerez sur les projets pédago, Laurent se charge de regarder ce que vous avez rendu pour ensuite pouvoir faire un point avec chacun sur ce qui est déjà acquis et ce qui peut être mis en place pour la suite.
+
+# Rendu par mail (ldevernay@simplon.co) avant mardi soir minuit!
