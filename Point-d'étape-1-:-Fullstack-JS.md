@@ -39,4 +39,4 @@ Pas de panique :
 * Version en ligne (surge/heroku/...)
 * Repo github avec commits fréquents
 
-## Rendu par mail avant mardi soir minuit!
+## Rendu par mail (ldevernay@simplon.co) avant mardi soir minuit!
