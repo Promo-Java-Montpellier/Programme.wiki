@@ -15,18 +15,20 @@ Pas de panique :
 * Responsive
 * Vanilla JS
 * jQuery/AJAX
-* NodeJS/Express
 * POO
 * JSON
 * Modélisation
 * BDD
 * API
 * Formulaire
+* PHP
+* (Java)
 
 ## Enoncé
-* A vous de réaliser un site pour une médiathèque. Celui-ci doit servir de catalogue mais aussi permettre la réservation de documents et le suivi des emprunts.
-* Les documents sont de plusieurs types : livres (de différentes sortes), DVD, CD, partitions, etc.
+* A vous de réaliser un site pour une médiathèque. Celui-ci doit servir de catalogue mais aussi permettre la réservation de documents et le suivi des emprunts
+* Les documents sont de plusieurs types : livres (de différentes sortes), DVD, CD, partitions, etc
 * Pour les livres, vous avez la possibilité de récupérer des infos via l'API google books : [Google Books APIs  |  Google Developers](https://developers.google.com/books/)
+* A l'aide des technos de votre choix, réalisez ce qui est demandé ici. Vous pouvez utiliser JS ou PHP mais pas Java ni un CMS (Wordpress ou autre)
 
 ### Bonus
 * Authentification/Inscription.  
@@ -46,4 +48,4 @@ Laurent (ldevernay@simplon.co) est dispo à distance.
 ### Et ensuite?
 Pendant que vous enchaînerez sur les projets pédago, Laurent se charge de regarder ce que vous avez rendu pour ensuite pouvoir faire un point avec chacun sur ce qui est déjà acquis et ce qui peut être mis en place pour la suite.
 
-# Rendu par mail (ldevernay@simplon.co) avant mardi soir minuit!
+# Rendu par mail (ldevernay@simplon.co) avant mardi 02/04 minuit!
