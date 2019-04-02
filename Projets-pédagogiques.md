@@ -3,7 +3,7 @@ Vous avez jusqu'au 16 avril minuit pour mener à bien vos projets.
 
 Les projets seront gérés en Agile, avec deux sprints d'une semaine.  
 N'oubliez pas de désigner un scrum master.    
-=> [Prez sur Agile/Scrum](https://slides.com/ldevernay/agile-scrum#/)
+=> [Prez sur Agile/Scrum](https://slides.com/ldevernay/agile-scrum#/)    
 Chaque jour, envoyer un mail pour le PPP (Produit, Prévu, Problème).    
 Le rendu se fera par mail à vos formateurs directement (ldevernay@simplon.co & gpailha@simplon.co), avec un lien github et une version en ligne.   
 
