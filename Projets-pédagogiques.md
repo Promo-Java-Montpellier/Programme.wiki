@@ -10,7 +10,10 @@ Le rendu se fera par mail à vos formateurs directement (ldevernay@simplon.co & 
 Des master class et autres rencontres pourront avoir lieu pendant ces deux semaines.   
 
 # Les équipes 
-![SOON!](https://gph.is/XIOQAA)
+* Thibault, Ioanna, Nicolas : DESL
+* Sabrina, Romain, Pablo : Check
+* Eric, Justine, Kevin : Projet 9
+* Medhi, Ruben, Benjamin : Burostation
 
 # Les règles
 Si vous devez contacter le client, mettez l'équipe pédago en copie.
