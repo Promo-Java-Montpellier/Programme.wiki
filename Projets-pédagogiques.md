@@ -1,4 +1,6 @@
 # Organisation
+Les projets commencent le 3 avril.
+Le premier jour, chaque groupe envoie ses notes, ce qu'il a compris du besoin et précise comment il compte s'organiser (ldevernay@simplon.co). C'est le Scrum Master qui envoie le mail (voir plus loin).    
 Vous avez jusqu'au 16 avril minuit pour mener à bien vos projets.
 
 Les projets seront gérés en Agile, avec deux sprints d'une semaine.  
