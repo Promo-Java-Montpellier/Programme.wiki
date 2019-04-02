@@ -4,7 +4,7 @@
 
 ## 03/04 au 16/04
 
-Projets pédagogiques
+[Projets pédagogiques](https://github.com/Promo-Java-Montpellier/Programme/wiki/Projets-p%C3%A9dagogiques)
 
 ## Prochainement
 
