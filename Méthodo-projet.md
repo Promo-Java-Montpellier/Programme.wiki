@@ -43,5 +43,4 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 * Pour en savoir plus :
 
     * [Communication Non Violente (CNV)](http://apprendreaeduquer.fr/972/)
-    * [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
     * [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
