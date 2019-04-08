@@ -13,7 +13,7 @@ ___
 * [Première évaluation](https://github.com/Promo-Java-Montpellier/Programme/wiki/Point-d'%C3%A9tape-1-:-Fullstack-JS-PHP)
 * [Projets pédagogiques](https://github.com/Promo-Java-Montpellier/Programme/wiki/Projets-p%C3%A9dagogiques)
 
-# Bonus
+# Fiches thématiques
 * [Bosser son anglais](https://github.com/Promo-Java-Montpellier/Programme/wiki/Bosser-son-anglais)
 * [Slides - JS101](https://slides.com/ldevernay/js-101#/)
 * [Culture du numérique](https://github.com/Promo-Java-Montpellier/Programme/wiki/Culture-du-num%C3%A9rique)
