@@ -8,3 +8,11 @@ ___
 > * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
 > * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via [github pages](https://pages.github.com) ou autre (surge,now, heroku, etc).
 > * Quoi qu'il arrive, exos faits ou pas, finis ou pas, envoyez un mail en précisant vos difficultés rencontrées et/ou la raison pour laquelle vous ne les avez pas envoyés! C'est indispensable pour qu'on sache où vous en êtes et de quoi vous avez besoin.
+
+# Programme
+* [Première évaluation](https://github.com/Promo-Java-Montpellier/Programme/wiki/Point-d'%C3%A9tape-1-:-Fullstack-JS-PHP)
+* [Projets pédagogiques](https://github.com/Promo-Java-Montpellier/Programme/wiki/Projets-p%C3%A9dagogiques)
+
+# Bonus
+* [Bosser son anglais](https://github.com/Promo-Java-Montpellier/Programme/wiki/Bosser-son-anglais)
+* [Slides - JS101](https://slides.com/ldevernay/js-101#/)
