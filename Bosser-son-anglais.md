@@ -1,7 +1,9 @@
+# Introduction
+[Je suis la reine d'Angleterre - Philippe Katerine](https://www.youtube.com/watch?v=nUyJ5CdqgAE)
 
 ## Le topo
 Pour la certification, on va vous demander de résumer votre projet en anglais.  
-ça tombe bien parce que vous allez brasser de l'anglais tout le long de la formation (veille techno, documentation, recherche de solutions, etc).   
+Ca tombe bien parce que vous allez brasser de l'anglais tout le long de la formation (veille techno, documentation, recherche de solutions, etc).   
 Voici quelques astuces en plus pour vous y préparer.    
 
 ## Les outils
@@ -15,3 +17,4 @@ Le plein de leçons gratuites en ligne :
 * https://mooec.com/
 * https://www.esolcourses.com/uk-english/beginners-course/free-english-lessons.html
 * http://www.talkenglish.com/speaking/listbasics.aspx
+
