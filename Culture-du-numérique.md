@@ -15,8 +15,3 @@ Ce n'est pas indispensable mais ça peut répondre à des questions que vous vou
 * [Dégooglisons internet](https://www.youtube.com/watch?v=z_qo20DiW1A&feature=youtu.be)
 * [Les femmes qui ont inventé l'informatique](https://hackernoon.com/a-brief-history-of-women-in-computing-e7253ac24306)
 * [Ils savent tout de nous](https://www.youtube.com/watch?v=uRhtJBplSow)
-
-
-## Bosser ses présentations
-* [Slides.com](https://slides.com/)
-* [Astuces](https://www.rodriguezcommaj.com/blog/a-few-tips-on-building-slides)
