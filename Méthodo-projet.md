@@ -1,9 +1,9 @@
 ## Méthodes Agile
 ### Principes
-[Slides de présenation](https://slides.com/ldevernay/agile-scrum#/)
-[What is Kanban?](https://kanbanblog.com/explained/)
-[Kanban - A brief introduction \| Atlassian](https://www.atlassian.com/agile/kanban)
-[What is a Kanban Board? \| Planview LeanKit](https://www.planview.com/resources/articles/what-is-kanban-board/)
+* [Slides de présenation](https://slides.com/ldevernay/agile-scrum#/)
+* [What is Kanban?](https://kanbanblog.com/explained/)
+* [Kanban - A brief introduction \| Atlassian](https://www.atlassian.com/agile/kanban)
+* [What is a Kanban Board? \| Planview LeanKit](https://www.planview.com/resources/articles/what-is-kanban-board/)
 
 ### Outils
 * [Taiga](https://taiga.io/)
