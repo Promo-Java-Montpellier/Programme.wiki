@@ -1,0 +1,8 @@
+* [Resources to learn Git](http://try.github.io/)
+* [Git Tutorial: Learn Git Basics For Free \| Codecademy](https://www.codecademy.com/learn/learn-git)
+* [git - petit guide - no deep shit!](http://rogerdudler.github.io/git-guide/index.fr.html)
+* [Git Cheat Sheet](https://www.git-tower.com/blog/git-cheat-sheet/)
+* [git-flow cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html)
+* [Learn Git Branching](https://learngitbranching.js.org/)
+* [Generating a new SSH key and adding it to the ssh-agent - GitHub Help](https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+* [A Hacker's Guide to Git \| Wildly Inaccurate](https://wildlyinaccurate.com/a-hackers-guide-to-git/)
