@@ -1,6 +1,8 @@
 Vous avez déjà vu pas mal de choses pour ce qui est du front.    
 Pour autant, c'est un domaine énorme avec plein de choses à voir et qui bouge beaucoup.   
 Voici donc une sélection de ressources pour vous aider à vous y retrouver.   
+Pour s'améliorer et apprendre, il n'y a pas de secret : il faut pratiquer.
+**Réalisez un CV ou un site perso qui dépote, envoyez-le-moi et j'y jetterai un oeil. **
 
 ## Les liens qui vont bien
 ### Avoir une vue d'ensemble du sujet
