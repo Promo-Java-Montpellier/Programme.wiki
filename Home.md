@@ -16,3 +16,4 @@ ___
 * [Slides - JS101](https://slides.com/ldevernay/js-101#/)
 * [Culture du numérique](https://github.com/Promo-Java-Montpellier/Programme/wiki/Culture-du-num%C3%A9rique)
 * [Méthodo projet](https://github.com/Promo-Java-Montpellier/Programme/wiki/M%C3%A9thodo-projet)
+* [Git](https://github.com/Promo-Java-Montpellier/Programme/wiki/Git)
