@@ -17,3 +17,4 @@ ___
 * [Culture du numérique](https://github.com/Promo-Java-Montpellier/Programme/wiki/Culture-du-num%C3%A9rique)
 * [Méthodo projet](https://github.com/Promo-Java-Montpellier/Programme/wiki/M%C3%A9thodo-projet)
 * [Git](https://github.com/Promo-Java-Montpellier/Programme/wiki/Git)
+* [Organiser sa veille techno](https://github.com/Promo-Java-Montpellier/Programme/wiki/Veille-techno)
