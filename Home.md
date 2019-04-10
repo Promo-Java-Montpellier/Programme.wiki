@@ -17,6 +17,12 @@ ___
 # Programme
 * [Première évaluation](https://github.com/Promo-Java-Montpellier/Programme/wiki/Point-d'%C3%A9tape-1-:-Fullstack-JS-PHP)
 * [Projets pédagogiques](https://github.com/Promo-Java-Montpellier/Programme/wiki/Projets-p%C3%A9dagogiques)
+* Semaine du 15 avril : JS & jQuery
+* Semaine du 22 avril : POO & JSON
+* Semaine du 29 avril : AJAX & Formulaires
+* Semaine du 6 mai : Node.js
+* Semaine du 13 mai : BDD et Modélisation
+* Semaine du 20 mai : Node.js et BDD
 
 # Fiches thématiques
 * [Guide de survie du frontend](https://github.com/Promo-Java-Montpellier/Programme/wiki/Guide-de-survie-du-front-end)
