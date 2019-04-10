@@ -11,6 +11,12 @@
 * Vendredi : p5.js
 * Lundi prochain : Taiga.io
 
+### Projets pédagogiques
+C'est la fin des projets pédago!    
+Rendu prévu pour mardi soir avant minuit.
+Présentation de ce qui aura été produit par les groupes devant l'ensemble de la promo mercredi matin.
+
+## Mercredi
 ### Kata
 En Javascript, écrire une fonction “masquer()” telle que : 
 * 1 string en entrée
@@ -30,10 +36,13 @@ Créez une fonction qui prend deux objets en entrée et écrit dans la console s
 * pareil(2,"2"); // le type est différent 
 
 #### Le retour du CV
-Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.    
+Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau. 
 
+### Révisions   
+Rappel : révisions à la carte.    
+Vous choisissez ce que vous voulez réviser, le formateur se met au rétro et c'est parti!
 
-## Mercredi  
+## Jeudi  
 ### jQuery, c'est parti!
 > Attention! Au cours de vos explorations pour vous former à jQuery, on vous parlera souvent d'AJAX. Pour l'instant, ne prêtez pas attention à cela. On en parlera plus tard.
 ![Run, you fools!](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/terminal01/2011/4/28/16/enhanced-buzz-28256-1304022880-33.jpg)
@@ -60,13 +69,10 @@ Les fondamentaux :
 #### Debug
 * [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
-#### Exercices à rendre dimanche
+### Exercices à rendre dimanche
 * [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique](https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
-
-### Révisions
-
 
 ## Vendredi
 ### Kata
@@ -83,7 +89,7 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices à rendre cette semaine?
 * [Le site qui va bien](https://jqueryui.com/)
 
-#### Exercices à rendre dimanche
+### Exercices à rendre dimanche
 * [Colors](https://github.com/SimplonSt-Gaudens/jq-colors)
 * [La revanche du quatre-quarts](https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
