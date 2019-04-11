@@ -36,7 +36,7 @@ Créez une fonction qui prend deux objets en entrée et écrit dans la console s
 * pareil(2,"2"); // le type est différent 
 
 #### Le retour du CV
-Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau. 
+A voir sur Simplonline.
 
 ### Révisions   
 Rappel : révisions à la carte.    
@@ -70,9 +70,8 @@ Les fondamentaux :
 * [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
 ### Exercices à rendre dimanche
-* [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
-* [Le bouton magique](https://github.com/SimplonSt-Gaudens/jquery-switcher)
-* [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
+* J'aime les pandas -> Simplonline
+* Formulaire de bienvenue -> Simplonline
 
 ## Vendredi
 ### Kata
@@ -90,8 +89,8 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * [Le site qui va bien](https://jqueryui.com/)
 
 ### Exercices à rendre dimanche
-* [Colors](https://github.com/SimplonSt-Gaudens/jq-colors)
-* [La revanche du quatre-quarts](https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
+* Les couleurs, les couleurs! -> Simplonline
+* La revanche du quatre-quarts -> Simplonline
 
 ### Lecture
 * [Cycle de vie du dev](http://maitre-du-monde.fr/talks/master2student.html)  
