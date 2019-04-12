@@ -70,8 +70,8 @@ Les fondamentaux :
 * [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
 ### Exercices à rendre dimanche
-* J'aime les pandas -> Simplonline
-* Formulaire de bienvenue -> Simplonline
+* [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
+* [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
 ## Vendredi
 ### Kata
