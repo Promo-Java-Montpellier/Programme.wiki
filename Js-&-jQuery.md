@@ -1,4 +1,4 @@
-# Semaine 4
+# Semaine du 15 avril
 ## Objectifs 
 * Revoir les bases de Js
 * Réaliser un programme complet
