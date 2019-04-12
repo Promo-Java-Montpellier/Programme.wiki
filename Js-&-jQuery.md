@@ -36,7 +36,7 @@ Créez une fonction qui prend deux objets en entrée et écrit dans la console s
 * pareil(2,"2"); // le type est différent 
 
 #### Le retour du CV
-A voir sur Simplonline.
+* [Tout est sur le repo!](https://github.com/Promo-Java-Montpellier/CV)
 
 ### Révisions   
 Rappel : révisions à la carte.    
