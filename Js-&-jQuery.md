@@ -89,8 +89,8 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices Ã
 * [Le site qui va bien](https://jqueryui.com/)
 
 ### Exercices Ã  rendre dimanche
-* Les couleurs, les couleurs! -> Simplonline
-* La revanche du quatre-quarts -> Simplonline
+* [Les couleurs, les couleurs!](https://github.com/SimplonSt-Gaudens/jq-colors)
+* [La revanche du quatre-quarts](https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
 ### Lecture
 * [Cycle de vie du dev](http://maitre-du-monde.fr/talks/master2student.html)  
