@@ -1,6 +1,7 @@
 # Rendu
 ___
 > * N'oubliez pas pour chaque rendu de bien mettre Laurent (ldevernay@simplon.co) et Gena (gpailha@simplon.co) en destinataires du mail et de bien indiquer le lien vers le repo qui contient tout ce qu'il faut.
+> * Après les projets pédago, tous les rendus se feront obligatoirement via SimplonLine!
 
 > * Un exo/projet = un repo!
 > * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
