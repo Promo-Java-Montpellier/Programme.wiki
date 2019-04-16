@@ -6,10 +6,10 @@
 
 ## Lundi
 ### Veille de la semaine
-* Mercredi : Materialize (CSS)
-* Jeudi : SEO
-* Vendredi : p5.js
-* Lundi prochain : Taiga.io
+* Mercredi : Bootstrap (Thibault)
+* Jeudi : SEO (Romain)
+* Vendredi : p5.js (Sabrina)
+* Lundi prochain : Taiga.io (Kevin)
 
 ### Projets pédagogiques
 C'est la fin des projets pédago!    
