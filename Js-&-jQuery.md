@@ -66,6 +66,9 @@ Les fondamentaux :
 * [RTFM : l'API jQuery](http://api.jquery.com/)
 * [Mémento jQuery](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
+#### En bonus
+* [Exo de mise en jambes](https://github.com/Orelab/jquery/blob/master/jquery.md)
+
 #### Debug
 * [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
