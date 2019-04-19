@@ -29,7 +29,7 @@ Bonus : il faut que le code produit soit le plus court possible.
 
 
 ### Exercices
-Tous les exercices sont à rendre avant dimanche minuit!
+Tous les exercices sont à rendre avant lundi minuit!
 #### La coercition
 Créez une fonction qui prend deux objets en entrée et écrit dans la console si leur type est identique ou pas.
 * pareil(2, 3); // le type est le même 
@@ -72,7 +72,7 @@ Les fondamentaux :
 #### Debug
 * [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
-### Exercices à rendre dimanche
+### Exercices à rendre lundi
 * [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
@@ -91,7 +91,7 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices à rendre cette semaine?
 * [Le site qui va bien](https://jqueryui.com/)
 
-### Exercices à rendre dimanche
+### Exercices à rendre lundi
 * [Les couleurs, les couleurs!](https://github.com/SimplonSt-Gaudens/jq-colors)
 * [La revanche du quatre-quarts](https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
