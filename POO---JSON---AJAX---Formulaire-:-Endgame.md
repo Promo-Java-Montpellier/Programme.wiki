@@ -138,12 +138,12 @@ diffBig2([10, 5, 2]) = 10-5 = 5
 #### XML ?!
 * XML reprend le même objectif que celui qu'on a vu pour JSON : stocker des données dans un fichier. Sauf qu'il utilise pour cela une syntaxe bien précise, avec notamment des balises (comme HTML). Ca donne quelque chose comme ça (en l'indentant, ce sera tout de suite plus lisible... comme HTML) : 
 
-      `<?xml version="1.0"?>`
-       `<contact-info>`
-       `<name>Tanmay Patil</name>`
-       `<company>TutorialsPoint</company>`
-       `<phone>(011) 123-4567</phone>`
-      `</contact-info>`
+      <?xml version="1.0"?>
+       <contact-info>
+       <name>Tanmay Patil</name>
+       <company>TutorialsPoint</company>
+       <phone>(011) 123-4567</phone>
+      </contact-info>
 
 #### OK mais comment ça marche? 
 * [JSON/AJAX/jQuery](http://www.alsacreations.com/article/lire/1161-json-ajax-jquery-jsonp-getjson.html)
@@ -205,7 +205,7 @@ requete.send();
 
 ```
 
-:warning: Une étrangeté est à noter dans ce 1er exemple très basique : la référence à `this.responseText``
+:warning: Une étrangeté est à noter dans ce 1er exemple très basique : la référence à `this.responseText`
  dans la fonction `traiteResultat()`.
 
 En fait, écrit de cette manière, traiteResultat s'éxecute dans le contexte ( aussi appelé **scope** )ππ de l'objet `requete` et non pas
