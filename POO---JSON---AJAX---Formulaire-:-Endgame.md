@@ -152,6 +152,11 @@ diffBig2([10, 5, 2]) = 10-5 = 5
 * [XML en détail](https://www.w3.org/XML/)
 * [Une petite présentation d'Ajax](http://boulogne.simplon.co/wp-content/uploads/2016/02/Tutoriel-JQuery-Ajax-Introduction.pdf)
 
+#### Tout ce qu'il vous faut pour bosser avec des API
+* [Liste d'API](https://github.com/toddmotto/public-apis)
+* [Le portail de toutes les API](https://rapidapi.com/)
+* [Postman, pour gérer/tester les API](https://www.getpostman.com/)
+
 ### Exercices
 * [Le formulaire client](https://github.com/ldevernay/formulaire_client)
 * [Trouve ma ville](https://github.com/ldevernay/trouve_ma_ville)
