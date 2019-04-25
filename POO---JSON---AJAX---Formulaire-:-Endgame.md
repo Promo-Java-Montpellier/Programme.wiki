@@ -290,6 +290,7 @@ On va trouver plein de types de champs :
 
 ### Exercice
 * [Gestion d'utilisateurs](https://github.com/ldevernay/gestion_utilisateurs)
+* [Ma météo](https://github.com/ldevernay/ma_meteo)
 
 ### De la lecture
 #### UI/UX
