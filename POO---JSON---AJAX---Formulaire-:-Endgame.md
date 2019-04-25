@@ -15,6 +15,7 @@ Récap sur les exos JS/jQuery, correction.
 ### Les bases de Js
 * [Au cas où, on reprend du début.](http://jstherightway.org/)
 * [Edabit est ton ami](https://edabit.com/)
+* [S'améliorer avec Js](http://developer.telerik.com/featured/leveling-up-your-javascript/)
 
 ### Programmation Orientée Objet : 
 Vous avez déjà abordé la POO, notamment avec Java.     
@@ -131,48 +132,19 @@ Non, pas lui.
 * Cette fonction renvoie le nombre de minutes qui séparent _heure_ de minuit.
 
 ## Vendredi
-### Ergonomie & accessibilité
+### De la lecture
+#### UI/UX
 
-* [8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
-* [Loi de Fitts](http://glossaire.infowebmaster.fr/loi-de-fitts/)
+* [Apple Design guidelines](https://developer.apple.com/design/)
 
-[:memo: Design principles](http://www.sylvantech.com/~talin/projects/ui_design.html)
-
-[:newspaper: In defense of eye candy](http://alistapart.com/article/indefenseofeyecandy)
-
-##### Trends
-- 1995 - 2010 : [évolution du Web Design](https://creativemarket.com/blog/2013/05/13/evolution-of-web-design)
-- [20 ans de webdesign](http://blog.hubspot.com/marketing/look-back-20-years-website-design)
-- [2004-2015](http://www.templatemonster.com/infographics/web-design-trends-years-2004-2014.php)
-- [2010](http://www.smashingmagazine.com/2010/05/web-design-trends-2010/)
-- 2017 : [Prédiction](http://www.creativebloq.com/features/10-top-ui-trends-for-2017)
-
-##### UI Design Guidelines
-
-- [Apple Design guidelines](https://developer.apple.com/design/)
-
-- [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html)
+* [Google Material Design](https://www.google.com/design/spec/material-design/introduction.html)
 	- [Google Design](https://design.google.com)
 
-- [Microsoft : Design Universal Windows App](https://dev.windows.com/fr-fr/design)
-- [Saleforce Lightning Design System](https://www.lightningdesignsystem.com) : [:newspaper: Présentation](https://medium.com/salesforce-ux/salesforce-lightning-design-system-lightning-experience-everywhere-dd15400da69#.i860zxfmh)
+* [Microsoft : Design Universal Windows App](https://dev.windows.com/fr-fr/design)
+
+* [:book: 52 weeks of UX ](http://52weeksofux.com/tagged/week_1)
 
 ##### Inspiration
 + [Dribbble](https://dribbble.com) : réseau social / portfolio pour designers
 + [Behance](https://www.behance.net) : réseau social / portfolio pour designers ( racheté par Adobe )
 
-### UI, Ergonomie, UX
-
-[:book: 52 weeks of UX ](http://52weeksofux.com/tagged/week_1)
-
-### Un premier tour chez OpQuast (avant la certification)
-
-[Accessibilité checklist 1](https://checklists.opquast.com/fr/accessibility-first-step/)
-
-[Accessibilité checklist 2](https://checklists.opquast.com/fr/accessibility-second-step/)
-
-### Et quelques liens en bonus
-
-* [S'améliorer avec Js](http://developer.telerik.com/featured/leveling-up-your-javascript/)
-* [Un peu de veille](http://www.scoop.it/u/thao-phan-dinh)
-* [Ce qu'il vous faut pour gérer les dates](https://momentjs.com)
