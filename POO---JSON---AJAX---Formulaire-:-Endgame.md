@@ -117,6 +117,10 @@ Non, pas lui.
 * [Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
 * [Un outil parmi d'autres, à vous de trouver celui qui vous convient le mieux](https://jsoncompare.com/#!/simple/)
 
+### Exercices
+* [Ma météo](https://github.com/ldevernay/ma_meteo)
+
+
 ## Jeudi
 ### Randori
 * Créez une fonction diffBig2() telle que : 
@@ -296,7 +300,6 @@ On va trouver plein de types de champs :
 
 ### Exercice
 * [Gestion d'utilisateurs](https://github.com/ldevernay/gestion_utilisateurs)
-* [Ma météo](https://github.com/ldevernay/ma_meteo)
 
 ### De la lecture
 #### UI/UX
