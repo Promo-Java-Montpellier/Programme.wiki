@@ -152,7 +152,7 @@ diffBig2([10, 5, 2]) = 10-5 = 5
 * [XML en détail](https://www.w3.org/XML/)
 * [Une petite présentation d'Ajax](http://boulogne.simplon.co/wp-content/uploads/2016/02/Tutoriel-JQuery-Ajax-Introduction.pdf)
 
-#### Exercices
+### Exercices
 * [Le formulaire client](https://github.com/ldevernay/formulaire_client)
 * [Trouve ma ville](https://github.com/ldevernay/trouve_ma_ville)
 
