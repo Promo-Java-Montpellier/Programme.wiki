@@ -68,10 +68,7 @@ L'utilisateur doit deviner la chaîne ABD.
 * Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
 
 ### Exercices
-#### Super Paint!
-Avec Socket.io et p5.js, créez un Paint collaboratif: plusieurs personnes dessinent en direct et en même temps sur le même support.    
-Un indice s'est glissé quelque part sur cette page, saurez-vous le trouver?
-**Travaillez par groupes de 3.**
+* [Super Paint!](https://github.com/ldevernay/super_paint)
 
 ## Jeudi & Vendredi : suite des exos
 [.](https://www.youtube.com/watch?v=bjULmG8fqc8)
