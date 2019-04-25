@@ -4,6 +4,8 @@
 * Voir tout ce qui nous manque pour le front-end
 
 ## Déroulé de la semaine
+Comme d'habitude, tous les exercices sont à rendre avant dimanche minuit.    
+
 * Lundi/Mardi : Laurent
 * Mercredi : férié
 * Jeudi/Vendredi : Thomas
@@ -32,23 +34,12 @@ Comme pour beaucoup d'aspects de JS, ES6 vous facilitera grandement la vie. #tea
 * [Prototypage et héritage](http://blog.xebia.fr/2013/06/10/javascript-retour-aux-bases-constructeur-prototype-et-heritage/)
 
 ### Exercices
-#### Exercice 1 : chrono
-Créez une classe Chrono avec :
-
-* une méthode start()
-* une méthode pause()
-* une méthode stop()
-* une propriété currentTime    
-
-* Indices : 
-    * [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
-    * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
-* Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel? 
+* [Le chrono](https://github.com/ldevernay/poo_chrono)
 
 ## Mardi
 ### Kata : développer un nombre
 * Rédigez une fonction expandedForm qui écrive un nombre sous sa forme développée.
-* **Exemple **: 
+* Exemple
 
         expandedForm(12); // Should return '10 + 2*1'
         expandedForm(42); // Should return '4*10 + 2*1'
@@ -162,34 +153,8 @@ diffBig2([10, 5, 2]) = 10-5 = 5
 * [Une petite présentation d'Ajax](http://boulogne.simplon.co/wp-content/uploads/2016/02/Tutoriel-JQuery-Ajax-Introduction.pdf)
 
 #### Exercices
-##### Le formulaire client
-Créer  un fichier JSON  contenant  des  informations  sur  un client (nom, prénom, âge, profession, email, téléphone etc...) 
-Créer une liste déroulante avec les noms des clients de la base et  lorsque  que  vous  sélectionnez  un  client,  l'ensemble de ses  informations apparaissent plus bas avec AJAX. 
-
-##### Trouve ma ville
-* [Avant de commencer : ExpressJs](http://expressjs.com/fr/)
-* [Avant de commencer : ExpressJS sur OC](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/le-framework-express-js)
-* [Avant de commencer: tuto en ligne de commande](https://github.com/azat-co/expressworks)
-
-###### Les consignes
-Sur une page, prévoyez les fonctionnalités suivantes :   
-**Step 1 : Météo**
-Afficher la météo de Toulouse (température en °C et description). Utilisez une requête vers OpenWeather.
-
-**Step 2 : Adresse**
-Récupérer la latitude et la longitude de Saint-Gaudens. Utiliser une requête vers GoogleMaps Api (pas la peine de clé API si vous ne faites pas bcp de requêtes).
-
-**Step 3 : Itinéraire**
-Récupérer le temps et la distance d'un itinéraire de Toulouse à St Gaudens. Utiliser une requête vers GoogleMaps API.
-
-**Bonus : Tout-en-un**    
-L'utilisateur saisit une ville pour obtenir :    
-* la mété
-* l'heure
-* la latitude et la longitude
-* le temps et la distance depuis St Gaudens.
-
-**Bonus ultime : affichez l'heure**
+*[Le formulaire client](https://github.com/ldevernay/formulaire_client)
+* [Trouve ma ville](https://github.com/ldevernay/trouve_ma_ville)
 
 ## Vendredi
 ### On reprend Ajax calmement
