@@ -156,6 +156,7 @@ diffBig2([10, 5, 2]) = 10-5 = 5
 * [Liste d'API](https://github.com/toddmotto/public-apis)
 * [Le portail de toutes les API](https://rapidapi.com/)
 * [Postman, pour gérer/tester les API](https://www.getpostman.com/)
+* [Insomnia, une alternative plus légère](https://insomnia.rest/)
 
 ### Exercices
 * [Le formulaire client](https://github.com/ldevernay/formulaire_client)
