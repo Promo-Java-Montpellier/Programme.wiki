@@ -124,6 +124,7 @@ Non, pas lui.
 #### Quelques liens pour la forme 
 * [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
 * [Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
+* [Un outil parmi d'autres, à vous de trouver celui qui vous convient le mieux](https://jsoncompare.com/#!/simple/)
 
 
 ## Jeudi
