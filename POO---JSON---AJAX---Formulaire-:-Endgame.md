@@ -27,6 +27,7 @@ Jetez-y un oeil, ça vous sera utile pour écrire du code propre.
 Comme pour beaucoup d'aspects de JS, ES6 vous facilitera grandement la vie. #teasing    
 
 #### Le plein de liens
+* [Un Repl pour s'entraîner](https://repl.it/@laurentdev/POO-1)
 * [Introduction sur MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
 * [Grafikart : POO en Js](https://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466)
 * [Le chapitre POO dans Eloquent Javascript](http://fr.eloquentjavascript.net/chapter8.html)
@@ -122,7 +123,7 @@ Non, pas lui.
 
 
 ## Jeudi
-### Randori
+### Kata
 * Créez une fonction diffBig2() telle que : 
 diffBig2([10, 5, 2]) = 10-5 = 5
 * La fonction, en partant d'une liste de nombres, renvoie la différence entre les deux plus grands.
