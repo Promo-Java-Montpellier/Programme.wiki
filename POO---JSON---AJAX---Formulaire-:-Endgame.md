@@ -148,6 +148,7 @@ diffBig2([10, 5, 2]) = 10-5 = 5
       </contact-info>
 
 #### OK mais comment ça marche? 
+* [Le Repl pour s'entraîner avec AJAX et les API](https://repl.it/@laurentdev/Ajax-API)
 * [JSON/AJAX/jQuery](http://www.alsacreations.com/article/lire/1161-json-ajax-jquery-jsonp-getjson.html)
 * [La doc qui va bien](http://api.jquery.com/jquery.ajax/)
 
