@@ -72,5 +72,10 @@ Cet exercice va vous occuper pour la majeure partie de la semaine.
 * [Bosser avec des API](https://github.com/ldevernay/weather-node)
 * [Une appli en ligne de commande](https://github.com/ldevernay/notes-node)
 
+### Quelques liens utiles
+* [Hébergement](https://www.openode.io/)
+* [Doc offline de Node](https://thomashunter.name/nodejs-documentation-pdf)
+* [Un livre de référence gratos et en français! :book:](https://oncletom.io/node.js/)
+
 [.](https://www.youtube.com/watch?v=bjULmG8fqc8)
 
