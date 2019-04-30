@@ -77,5 +77,17 @@ Cet exercice va vous occuper pour la majeure partie de la semaine.
 * [Doc offline de Node](https://thomashunter.name/nodejs-documentation-pdf)
 * [Un livre de référence gratos et en français! :book:](https://oncletom.io/node.js/)
 
+### Les modules NPM qui vous seront utiles
+Cherchez-les sur [NPM](https://www.npmjs.com/) pour comprendre ce qu'elles font. 
+* Express
+* socket.io
+* body-parser
+* lodash :wrench: 
+* axios 
+* passport :key: 
+* fs :file_folder: 
+* momentjs (et son alternative dayjs) :calendar: 
+* yargs : pour gérer la ligne de commande
+
 [.](https://www.youtube.com/watch?v=bjULmG8fqc8)
 
