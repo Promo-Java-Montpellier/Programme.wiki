@@ -21,7 +21,7 @@ ___
 * [Semaine du 15 avril : JS & jQuery](https://github.com/Promo-Java-Montpellier/Programme/wiki/Js-&-jQuery)
 * Semaine du 22 avril : Hackathon
 * [Semaine du 29 avril : POO & JSON + AJAX & Formulaires](https://github.com/Promo-Java-Montpellier/Programme/wiki/POO---JSON---AJAX---Formulaire-:-Endgame)
-* Semaine du 6 mai : Node.js
+* [Semaine du 6 mai : Node.js](https://github.com/Promo-Java-Montpellier/Programme/wiki/NodeJS-:-l'autre-c%C3%B4t%C3%A9-de-Javascript)
 * Semaine du 13 mai : BDD et Modélisation
 * Semaine du 20 mai : Node.js et BDD
 
