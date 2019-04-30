@@ -60,8 +60,17 @@ L'utilisateur doit deviner la chaîne ABD.
 * Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
 
 ### Exercices
-* [Super Paint!](https://github.com/ldevernay/super_paint)
+* [Super Paint!](https://github.com/ldevernay/super_paint)    
+Cet exercice va vous occuper pour la majeure partie de la semaine. 
 
 ## Jeudi & Vendredi : suite des exos
+### Quelques petits projets Node
+* [Blog](https://github.com/ldevernay/node_blog)
+* [Tests unitaires](https://github.com/ldevernay/node_unittest)
+* [Une Todo-list en API](https://github.com/ldevernay/node_todoAPI)
+* [Un premier serveur avec Express](https://github.com/ldevernay/node_webserver)
+* [Bosser avec des API](https://github.com/ldevernay/weather-node)
+* [Une appli en ligne de commande](https://github.com/ldevernay/notes-node)
+
 [.](https://www.youtube.com/watch?v=bjULmG8fqc8)
 
