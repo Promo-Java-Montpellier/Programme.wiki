@@ -33,6 +33,7 @@ Comme pour beaucoup d'aspects de JS, ES6 vous facilitera grandement la vie. #tea
 * [Le chapitre POO dans Eloquent Javascript](http://fr.eloquentjavascript.net/chapter8.html)
 * [POO, prototype et Js](http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
 * [Prototypage et héritage](http://blog.xebia.fr/2013/06/10/javascript-retour-aux-bases-constructeur-prototype-et-heritage/)
+* [BONUS : avec es6, c'est tout de suite plus simple :heart_eyes: ](https://repl.it/@laurentdev/POO-es6)
 
 ### Exercices
 * [Le chrono](https://github.com/ldevernay/poo_chrono)
