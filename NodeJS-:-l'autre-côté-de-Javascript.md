@@ -86,8 +86,8 @@ Cherchez-les sur [NPM](https://www.npmjs.com/) pour comprendre ce qu'elles font.
 * axios 
 * passport :key: 
 * fs :file_folder: 
-* momentjs (et son alternative dayjs) :calendar: 
-* yargs : pour gérer la ligne de commande
+* momentjs (et son alternative ultra-légère dayjs) :calendar: 
+* yargs : pour utiliser la ligne de commande
 
 [.](https://www.youtube.com/watch?v=bjULmG8fqc8)
 
